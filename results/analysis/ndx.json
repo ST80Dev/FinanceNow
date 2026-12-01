@@ -4,63 +4,63 @@
   "asset_class": "index",
   "benchmark": null,
   "model_version": "0.1.0",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "data_period": {
     "first": "2010-01-04",
-    "last": "2026-11-27",
-    "sessions": 4252
+    "last": "2026-11-30",
+    "sessions": 4253
   },
   "features_latest": {
-    "ret": 0.02575,
-    "rv_5": 0.74601,
-    "rv_21": 0.47163,
-    "rv_63": 0.30644,
-    "park_21": 0.27657,
-    "gk_21": 0.25458,
-    "park_63": 0.18528,
-    "gk_63": 0.17486,
-    "atr_pct": 0.03232,
-    "mom_1m": -0.1093,
-    "mom_3m": -0.09648,
-    "mom_6m": -0.12659,
-    "mom_12m": 0.06604,
-    "dist_ma50": -0.08198,
-    "dist_ma200": -0.05007,
-    "vol_z": -1.93995,
-    "skew_63": -0.27749,
-    "kurt_63": 3.87248,
-    "drawdown": -0.14406
+    "ret": 0.01261,
+    "rv_5": 0.52923,
+    "rv_21": 0.47441,
+    "rv_63": 0.30771,
+    "park_21": 0.27718,
+    "gk_21": 0.25512,
+    "park_63": 0.18574,
+    "gk_63": 0.17537,
+    "atr_pct": 0.03087,
+    "mom_1m": -0.08282,
+    "mom_3m": -0.08467,
+    "mom_6m": -0.11992,
+    "mom_12m": 0.06995,
+    "dist_ma50": -0.0676,
+    "dist_ma200": -0.03789,
+    "vol_z": 1.23295,
+    "skew_63": -0.29759,
+    "kurt_63": 3.77374,
+    "drawdown": -0.1332
   },
   "regime": {
     "available": true,
-    "as_of": "2026-11-27",
+    "as_of": "2026-11-30",
     "current": "turbolento",
     "probabilities": {
       "calmo": 0.0,
       "normale": 0.0,
       "turbolento": 1.0
     },
-    "days_in_state": 20,
+    "days_in_state": 21,
     "states": [
       {
         "label": "calmo",
-        "share_of_days": 0.3442,
+        "share_of_days": 0.3441,
         "ret_ann": 0.1769,
         "vol_ann": 0.117,
         "expected_duration_days": 35.8
       },
       {
         "label": "normale",
-        "share_of_days": 0.3704,
+        "share_of_days": 0.3703,
         "ret_ann": 0.2552,
         "vol_ann": 0.1683,
         "expected_duration_days": 27.8
       },
       {
         "label": "turbolento",
-        "share_of_days": 0.2855,
-        "ret_ann": 0.0364,
-        "vol_ann": 0.3258,
+        "share_of_days": 0.2857,
+        "ret_ann": 0.0396,
+        "vol_ann": 0.3257,
         "expected_duration_days": 57.4
       }
     ],
@@ -3559,7 +3559,8 @@
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
-      "2026-11-27"
+      "2026-11-27",
+      "2026-11-30"
     ],
     "state": [
       0,
@@ -7017,6 +7018,7 @@
       1,
       1,
       1,
+      2,
       2,
       2,
       2,
@@ -10498,6 +10500,7 @@
       0.92,
       0.916,
       0.934,
+      1.0,
       1.0,
       1.0,
       1.0,
