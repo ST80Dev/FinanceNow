@@ -4,62 +4,62 @@
   "asset_class": "stock",
   "benchmark": "ndx",
   "model_version": "0.1.0",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "data_period": {
     "first": "2010-01-04",
-    "last": "2026-12-02",
-    "sessions": 4255
+    "last": "2026-12-03",
+    "sessions": 4256
   },
   "features_latest": {
-    "ret": 0.01925,
-    "rv_5": 0.19809,
-    "rv_21": 0.28176,
-    "rv_63": 0.45277,
-    "park_21": 0.28266,
-    "gk_21": 0.2847,
-    "park_63": 0.29726,
-    "gk_63": 0.29147,
-    "atr_pct": 0.02789,
-    "mom_1m": 0.08778,
-    "mom_3m": -0.06882,
-    "mom_6m": -0.03134,
-    "mom_12m": -0.15108,
-    "dist_ma50": 0.07668,
-    "dist_ma200": -0.04323,
-    "vol_z": -0.65568,
-    "skew_63": -2.24897,
-    "kurt_63": 9.59823,
-    "drawdown": -0.34088,
-    "beta_63": -0.25523,
-    "corr_63": -0.17417,
-    "beta_252": -0.3087,
-    "corr_252": -0.20277,
-    "rs_3m": -0.00596,
-    "rs_12m": -0.22794
+    "ret": -0.02863,
+    "rv_5": 0.33556,
+    "rv_21": 0.26844,
+    "rv_63": 0.45598,
+    "park_21": 0.27646,
+    "gk_21": 0.28504,
+    "park_63": 0.29815,
+    "gk_63": 0.29269,
+    "atr_pct": 0.02911,
+    "mom_1m": 0.09565,
+    "mom_3m": -0.10129,
+    "mom_6m": -0.03525,
+    "mom_12m": -0.1965,
+    "dist_ma50": 0.04752,
+    "dist_ma200": -0.07077,
+    "vol_z": -1.35545,
+    "skew_63": -2.161,
+    "kurt_63": 9.09069,
+    "drawdown": -0.35948,
+    "beta_63": -0.27017,
+    "corr_63": -0.18283,
+    "beta_252": -0.31564,
+    "corr_252": -0.20696,
+    "rs_3m": -0.03571,
+    "rs_12m": -0.27385
   },
   "regime": {
     "available": true,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "current": "normale",
     "probabilities": {
-      "calmo": 0.0014,
-      "normale": 0.9978,
-      "turbolento": 0.0008
+      "calmo": 0.0011,
+      "normale": 0.9977,
+      "turbolento": 0.0012
     },
-    "days_in_state": 6,
+    "days_in_state": 7,
     "states": [
       {
         "label": "calmo",
-        "share_of_days": 0.6061,
+        "share_of_days": 0.6059,
         "ret_ann": 0.072,
         "vol_ann": 0.2129,
         "expected_duration_days": 37.8
       },
       {
         "label": "normale",
-        "share_of_days": 0.322,
-        "ret_ann": 0.3161,
-        "vol_ann": 0.2915,
+        "share_of_days": 0.3222,
+        "ret_ann": 0.3094,
+        "vol_ann": 0.2917,
         "expected_duration_days": 24.9
       },
       {
@@ -3568,7 +3568,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "state": [
       0,
@@ -7043,6 +7044,7 @@
       2,
       2,
       2,
+      1,
       1,
       1,
       1,
@@ -10528,6 +10530,7 @@
       0.037,
       0.011,
       0.001,
+      0.001,
       0.001
     ]
   },
@@ -10535,20 +10538,14 @@
     "method": "z-score robusto mediana/MAD su 252 sedute precedenti",
     "threshold": 4.0,
     "count_by_kind": {
-      "gap": 148,
+      "gap": 149,
       "range": 129,
       "rendimento_vs_bench": 81,
       "rendimento": 77,
       "volume": 23
     },
-    "count_last_365_days": 31,
+    "count_last_365_days": 32,
     "recent": [
-      {
-        "date": "2025-04-04",
-        "kind": "range",
-        "z": 10.51,
-        "value": 0.08624
-      },
       {
         "date": "2025-04-04",
         "kind": "rendimento",
@@ -10859,6 +10856,12 @@
         "kind": "rendimento_vs_bench",
         "z": 4.19,
         "value": 0.06251
+      },
+      {
+        "date": "2026-12-03",
+        "kind": "gap",
+        "z": -4.03,
+        "value": -0.03243
       }
     ],
     "count_last_365_days_earnings": 9
@@ -10869,7 +10872,7 @@
       "date": "2027-02-10",
       "timing": "dopo la chiusura",
       "reaction_session": "2027-02-11",
-      "sessions_until": 51
+      "sessions_until": 50
     },
     "n_reactions": 54,
     "typical_move": 0.04265524831935941,
@@ -10881,7 +10884,7 @@
       "session": "2026-10-29",
       "reaction": -0.005349301700569242,
       "reaction_vs_bench": 0.00852050883261768,
-      "sessions_ago": 23
+      "sessions_ago": 24
     },
     "history": [
       {

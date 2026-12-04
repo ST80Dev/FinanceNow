@@ -4,49 +4,49 @@
   "asset_class": "stock",
   "benchmark": "ndx",
   "model_version": "0.1.0",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "data_period": {
     "first": "2010-01-04",
-    "last": "2026-12-02",
-    "sessions": 4255
+    "last": "2026-12-03",
+    "sessions": 4256
   },
   "features_latest": {
-    "ret": -0.04235,
-    "rv_5": 0.66366,
-    "rv_21": 1.05832,
-    "rv_63": 0.75581,
-    "park_21": 0.59876,
-    "gk_21": 0.58611,
-    "park_63": 0.44881,
-    "gk_63": 0.44481,
-    "atr_pct": 0.07597,
-    "mom_1m": -0.12135,
-    "mom_3m": -0.27895,
-    "mom_6m": -0.41076,
-    "mom_12m": 0.26759,
-    "dist_ma50": -0.21375,
-    "dist_ma200": -0.297,
-    "vol_z": 0.04592,
-    "skew_63": -0.10192,
-    "kurt_63": 1.44965,
-    "drawdown": -0.54069,
-    "beta_63": 2.10965,
-    "corr_63": 0.86242,
-    "beta_252": 2.21762,
-    "corr_252": 0.77913,
-    "rs_3m": -0.21608,
-    "rs_12m": 0.19073
+    "ret": 0.03806,
+    "rv_5": 0.55861,
+    "rv_21": 1.06582,
+    "rv_63": 0.76056,
+    "park_21": 0.60823,
+    "gk_21": 0.59732,
+    "park_63": 0.45337,
+    "gk_63": 0.45002,
+    "atr_pct": 0.07208,
+    "mom_1m": -0.10283,
+    "mom_3m": -0.23506,
+    "mom_6m": -0.37455,
+    "mom_12m": 0.26496,
+    "dist_ma50": -0.16935,
+    "dist_ma200": -0.25868,
+    "vol_z": -0.45659,
+    "skew_63": -0.13347,
+    "kurt_63": 1.35363,
+    "drawdown": -0.52287,
+    "beta_63": 2.13383,
+    "corr_63": 0.86574,
+    "beta_252": 2.21723,
+    "corr_252": 0.77923,
+    "rs_3m": -0.16948,
+    "rs_12m": 0.18762
   },
   "regime": {
     "available": true,
-    "as_of": "2026-12-02",
+    "as_of": "2026-12-03",
     "current": "turbolento",
     "probabilities": {
       "calmo": 0.0,
       "normale": 0.0,
       "turbolento": 1.0
     },
-    "days_in_state": 229,
+    "days_in_state": 230,
     "states": [
       {
         "label": "calmo",
@@ -57,16 +57,16 @@
       },
       {
         "label": "normale",
-        "share_of_days": 0.3315,
+        "share_of_days": 0.3314,
         "ret_ann": 0.3039,
         "vol_ann": 0.303,
         "expected_duration_days": 25.8
       },
       {
         "label": "turbolento",
-        "share_of_days": 0.5167,
-        "ret_ann": 0.2107,
-        "vol_ann": 0.5134,
+        "share_of_days": 0.5168,
+        "ret_ann": 0.2159,
+        "vol_ann": 0.5135,
         "expected_duration_days": 47.3
       }
     ],
@@ -3568,7 +3568,8 @@
       "2026-11-27",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "state": [
       0,
@@ -6820,6 +6821,7 @@
       1,
       1,
       1,
+      2,
       2,
       2,
       2,
@@ -10528,6 +10530,7 @@
       1.0,
       1.0,
       1.0,
+      1.0,
       1.0
     ]
   },
@@ -10861,19 +10864,19 @@
       "date": "2027-02-11",
       "timing": "dopo la chiusura",
       "reaction_session": "2027-02-12",
-      "sessions_until": 52
+      "sessions_until": 51
     },
     "n_reactions": 68,
     "typical_move": 0.026335131948593826,
-    "typical_day_move": 0.012481455866592883,
-    "move_ratio": 2.1099407176594567,
+    "typical_day_move": 0.01248246051454105,
+    "move_ratio": 2.1097708995686824,
     "share_up": 0.5,
     "last": {
       "date": "2026-11-12",
       "session": "2026-11-13",
       "reaction": -0.027814651153719616,
       "reaction_vs_bench": -0.015528058384469468,
-      "sessions_ago": 12
+      "sessions_ago": 13
     },
     "history": [
       {
