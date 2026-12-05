@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T11:18:42+00:00",
+  "generated": "2026-12-05T04:00:15+00:00",
   "min_sessions_verdict": 63,
   "strategies": [
     {
@@ -8,12 +8,12 @@
       "kind": "buy_hold",
       "is_benchmark": true,
       "start": "2026-11-19",
-      "as_of": "2026-12-03",
-      "n_sessions": 10,
-      "return": 0.037807,
-      "day_return": -0.018572,
-      "cash_share": 0.0096,
-      "decision_as_of": "2026-12-03",
+      "as_of": "2026-12-04",
+      "n_sessions": 11,
+      "return": 0.028747,
+      "day_return": -0.00906,
+      "cash_share": 0.0097,
+      "decision_as_of": "2026-12-04",
       "weights": [
         {
           "symbol": "QQQ",
@@ -32,7 +32,8 @@
           "2026-11-30",
           "2026-12-01",
           "2026-12-02",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "returns": [
           0.0,
@@ -44,11 +45,12 @@
           0.044843,
           0.049794,
           0.056379,
-          0.037807
+          0.037807,
+          0.028747
         ]
       },
       "last_run": {
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -60,17 +62,17 @@
       "kind": "assess_rule",
       "is_benchmark": false,
       "start": "2026-11-19",
-      "as_of": "2026-12-03",
-      "n_sessions": 10,
-      "return": -0.001859,
-      "day_return": 0.000723,
-      "cash_share": 0.8516,
-      "decision_as_of": "2026-12-03",
+      "as_of": "2026-12-04",
+      "n_sessions": 11,
+      "return": -0.002871,
+      "day_return": -0.001012,
+      "cash_share": 0.8524,
+      "decision_as_of": "2026-12-04",
       "weights": [
         {
           "symbol": "AAPL",
           "weight": 0.15,
-          "reason": "Nella norma, rischio normale"
+          "reason": "Nella norma, rischio basso"
         }
       ],
       "series": {
@@ -84,7 +86,8 @@
           "2026-11-30",
           "2026-12-01",
           "2026-12-02",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "returns": [
           0.0,
@@ -96,11 +99,12 @@
           0.000161,
           -0.000653,
           -0.002582,
-          -0.001859
+          -0.001859,
+          -0.002871
         ]
       },
       "last_run": {
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -112,12 +116,12 @@
       "kind": "indication",
       "is_benchmark": false,
       "start": "2026-11-20",
-      "as_of": "2026-12-03",
-      "n_sessions": 9,
-      "return": -0.016451,
-      "day_return": 0.003454,
-      "cash_share": 0.8063,
-      "decision_as_of": "2026-12-03",
+      "as_of": "2026-12-04",
+      "n_sessions": 10,
+      "return": -0.01493,
+      "day_return": 0.001521,
+      "cash_share": 0.8051,
+      "decision_as_of": "2026-12-04",
       "weights": [
         {
           "symbol": "PSQ",
@@ -135,7 +139,8 @@
           "2026-11-30",
           "2026-12-01",
           "2026-12-02",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "returns": [
           0.0,
@@ -146,11 +151,12 @@
           -0.017695,
           -0.018697,
           -0.019905,
-          -0.016451
+          -0.016451,
+          -0.01493
         ]
       },
       "last_run": {
-        "as_of": "2026-12-03",
+        "as_of": "2026-12-04",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -161,7 +167,7 @@
     {
       "strategy": "regola_assess",
       "benchmark": "bench_qqq",
-      "n_sessions": 10,
+      "n_sessions": 11,
       "dates": [
         "2026-11-19",
         "2026-11-20",
@@ -172,7 +178,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ],
       "excess": [
         0.0,
@@ -184,7 +191,8 @@
         -0.044682,
         -0.050447,
         -0.058961,
-        -0.039666
+        -0.039666,
+        -0.031618
       ],
       "verdict": "presto"
     }
