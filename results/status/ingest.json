@@ -1,15 +1,15 @@
 {
-  "run_started": "2026-12-05T03:44:22+00:00",
-  "run_finished": "2026-12-05T03:46:05+00:00",
+  "run_started": "2026-12-08T07:49:06+00:00",
+  "run_finished": "2026-12-08T07:50:53+00:00",
   "mode": "daily",
-  "requests": 40,
+  "requests": 41,
   "max_requests": 200,
   "disabled_sources": {
     "stooq": "STOOQ_API_KEY assente (senza chiave Stooq restituisce una pagina anti-bot)"
   },
   "summary": {
-    "updated": 38,
-    "refreshed": 1
+    "updated": 37,
+    "refreshed": 2
   },
   "missing": [],
   "stale": [],
@@ -21,9 +21,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "qqq": {
       "id": "qqq",
@@ -31,9 +31,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "spx": {
       "id": "spx",
@@ -41,9 +41,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "nvda": {
       "id": "nvda",
@@ -53,9 +53,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "aapl": {
       "id": "aapl",
@@ -63,19 +63,21 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "googl": {
       "id": "googl",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "close sovrapposti diversi (max 7.71e-04): nuovo aggiustamento"
+      ],
+      "status": "refreshed",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "msft": {
       "id": "msft",
@@ -83,9 +85,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "amzn": {
       "id": "amzn",
@@ -93,9 +95,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "meta": {
       "id": "meta",
@@ -103,9 +105,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 3658,
+      "rows": 3659,
       "first_date": "2012-05-18",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "avgo": {
       "id": "avgo",
@@ -113,9 +115,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "tsla": {
       "id": "tsla",
@@ -123,9 +125,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4135,
+      "rows": 4136,
       "first_date": "2010-06-29",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "mu": {
       "id": "mu",
@@ -133,9 +135,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "amd": {
       "id": "amd",
@@ -143,9 +145,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "cost": {
       "id": "cost",
@@ -153,9 +155,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "nflx": {
       "id": "nflx",
@@ -163,9 +165,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "pltr": {
       "id": "pltr",
@@ -173,9 +175,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 1553,
+      "rows": 1554,
       "first_date": "2020-09-30",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "csco": {
       "id": "csco",
@@ -183,9 +185,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "tmus": {
       "id": "tmus",
@@ -193,9 +195,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "asml": {
       "id": "asml",
@@ -203,21 +205,19 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "pep": {
       "id": "pep",
-      "warnings": [
-        "close sovrapposti diversi (max 1.06e-02): nuovo aggiustamento"
-      ],
-      "status": "refreshed",
+      "warnings": [],
+      "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "lin": {
       "id": "lin",
@@ -225,9 +225,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "adbe": {
       "id": "adbe",
@@ -235,9 +235,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "qcom": {
       "id": "qcom",
@@ -245,9 +245,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "intu": {
       "id": "intu",
@@ -255,9 +255,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "txn": {
       "id": "txn",
@@ -265,9 +265,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "amat": {
       "id": "amat",
@@ -275,9 +275,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "isrg": {
       "id": "isrg",
@@ -285,9 +285,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "bkng": {
       "id": "bkng",
@@ -295,9 +295,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "amgn": {
       "id": "amgn",
@@ -305,9 +305,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "lrcx": {
       "id": "lrcx",
@@ -315,9 +315,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "klac": {
       "id": "klac",
@@ -325,9 +325,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "panw": {
       "id": "panw",
@@ -335,19 +335,21 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 3615,
+      "rows": 3616,
       "first_date": "2012-07-20",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "adi": {
       "id": "adi",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "close sovrapposti diversi (max 3.14e-03): nuovo aggiustamento"
+      ],
+      "status": "refreshed",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "crwd": {
       "id": "crwd",
@@ -355,9 +357,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 1882,
+      "rows": 1883,
       "first_date": "2019-06-12",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "meli": {
       "id": "meli",
@@ -365,9 +367,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "hon": {
       "id": "hon",
@@ -375,9 +377,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "gild": {
       "id": "gild",
@@ -385,9 +387,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "cmcsa": {
       "id": "cmcsa",
@@ -395,9 +397,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     },
     "sbux": {
       "id": "sbux",
@@ -405,9 +407,9 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4257,
+      "rows": 4258,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-04"
+      "last_date": "2026-12-07"
     }
   }
 }

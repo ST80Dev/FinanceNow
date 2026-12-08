@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T03:58:54+00:00",
+  "generated": "2026-12-08T08:02:31+00:00",
   "model_version": "0.2.0",
   "experimental": true,
   "feature_labels": {
@@ -19,205 +19,517 @@
     "earn_rx": "reazione all'ultima trimestrale (se recente)"
   },
   "instruments": {
-    "nflx": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5655767966152709,
-        "p_base": 0.538434819426974,
-        "q10": -0.05040401761716372,
-        "q50": 0.005003347599371182,
-        "q90": 0.055250318687810065,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2556
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1948
-          },
-          {
-            "feature": "dist_ma200",
-            "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0729
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6137514445228667,
-        "p_base": 0.5752503410817305,
-        "q10": -0.09875876274424401,
-        "q50": 0.020225285125548605,
-        "q90": 0.12761129461243972,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.4003
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.3022
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0941
-          }
-        ]
-      }
-    },
     "lrcx": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5834567036139364,
-        "p_base": 0.5535042802228298,
-        "q10": -0.19958022809560308,
-        "q50": 0.01981130279551472,
-        "q90": 0.218769687960608,
+        "origin": "2026-12-07",
+        "p_up": 0.6054009082035289,
+        "p_base": 0.5533753225760218,
+        "q10": -0.16979458855813395,
+        "q50": 0.016860447223851747,
+        "q90": 0.18613699211095883,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.3622
+            "effect": 0.4161
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.3267
+            "effect": -0.3794
           },
           {
             "feature": "dist_ma200",
             "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.082
+            "effect": 0.0869
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6517925196266796,
-        "p_base": 0.5941584006421181,
-        "q10": -0.3910461373266397,
-        "q50": 0.080084231564927,
-        "q90": 0.5052908972409623,
+        "origin": "2026-12-07",
+        "p_up": 0.6521767384933609,
+        "p_base": 0.5940138611515449,
+        "q10": -0.33275421897435264,
+        "q50": 0.06812694692165064,
+        "q90": 0.42995104269306494,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.567
+            "effect": 0.6494
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.5068
+            "effect": -0.5862
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.1923
+            "effect": 0.2074
           }
         ]
       }
     },
     "meli": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5388001812321843,
-        "p_base": 0.5259554222054058,
-        "q10": -0.0975820390290197,
-        "q50": 0.009686467146843765,
-        "q90": 0.10696446452958445,
+        "origin": "2026-12-07",
+        "p_up": 0.5595045448649044,
+        "p_base": 0.5260683545910878,
+        "q10": -0.06320633099915879,
+        "q50": 0.006276330812861881,
+        "q90": 0.06928981915418925,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2488
+            "effect": 0.2362
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1864
+            "effect": -0.1566
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0465
+            "effect": -0.0464
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.5792695390325925,
-        "p_base": 0.5549241770543138,
-        "q10": -0.19119669217171428,
-        "q50": 0.039156096196233996,
-        "q90": 0.24705511425689286,
+        "origin": "2026-12-07",
+        "p_up": 0.5975130723979596,
+        "p_base": 0.5547889084105241,
+        "q10": -0.12386833693853878,
+        "q50": 0.025360374518753722,
+        "q90": 0.16005002367073068,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.3897
+            "effect": 0.3689
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.2892
+            "effect": -0.242
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0937
+            "effect": 0.097
           }
         ]
       }
     },
     "meta": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5856234280332485,
-        "p_base": 0.5594113700949448,
-        "q10": -0.08251069441405227,
-        "q50": 0.008190412279326315,
-        "q90": 0.09044402365212535,
+        "origin": "2026-12-07",
+        "p_up": 0.5855997578748666,
+        "p_base": 0.5595336723219899,
+        "q10": -0.08171384746262447,
+        "q50": 0.008114110256992947,
+        "q90": 0.08957864858749054,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.09
+            "effect": 0.1445
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0335
+            "effect": -0.0334
           },
           {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0255
+            "feature": "ret_5",
+            "label": "andamento dell'ultima settimana",
+            "effect": -0.0178
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6623717568658308,
-        "p_base": 0.6249681148449344,
-        "q10": -0.16166675750715168,
-        "q50": 0.03310851791828103,
-        "q90": 0.20889796153795373,
+        "origin": "2026-12-07",
+        "p_up": 0.6654861707630113,
+        "p_base": 0.6250665181374451,
+        "q10": -0.16013836319939911,
+        "q50": 0.03278617414208159,
+        "q90": 0.20691445008560266,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1397
+            "effect": 0.2233
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.047
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.054
+            "effect": 0.023
+          }
+        ]
+      }
+    },
+    "msft": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.6029567047896076,
+        "p_base": 0.5717369044969258,
+        "q10": -0.04628897823213244,
+        "q50": 0.004596453168245002,
+        "q90": 0.050744203623832335,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.0897
+          },
+          {
+            "feature": "ret_5",
+            "label": "andamento dell'ultima settimana",
+            "effect": 0.0499
+          },
+          {
+            "feature": "mom_1m",
+            "label": "andamento dell'ultimo mese",
+            "effect": -0.0426
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6706063368167853,
+        "p_base": 0.6235507231553256,
+        "q10": -0.09071462718307093,
+        "q50": 0.018572598749212965,
+        "q90": 0.11721218341000261,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.1404
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.0976
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.046
+          }
+        ]
+      }
+    },
+    "mu": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.6026956155868314,
+        "p_base": 0.5331305014837432,
+        "q10": -0.20726675160544955,
+        "q50": 0.02058139871463803,
+        "q90": 0.22721577899544587,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.3214
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.2621
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.106
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6607229986507173,
+        "p_base": 0.5694391919643993,
+        "q10": -0.4061901302950481,
+        "q50": 0.083161961197679,
+        "q90": 0.5248374328364219,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.5017
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.405
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.1759
+          }
+        ]
+      }
+    },
+    "ndx": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.6266523384327409,
+        "p_base": 0.585154983592971,
+        "q10": -0.07037808814398708,
+        "q50": 0.006988479732739024,
+        "q90": 0.077151844171739,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.1167
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0334
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.0273
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.7040622289446243,
+        "p_base": 0.6632482656884069,
+        "q10": -0.13792315734045052,
+        "q50": 0.028237909795288185,
+        "q90": 0.17821022823640584,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.1825
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.0705
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0471
+          }
+        ]
+      }
+    },
+    "nflx": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.5702523052161624,
+        "p_base": 0.5385448141014456,
+        "q10": -0.0520753666718329,
+        "q50": 0.005171036243787911,
+        "q90": 0.057087520854950724,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.2298
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.1488
+          },
+          {
+            "feature": "dist_ma200",
+            "label": "distanza dalla media mobile a 200 sedute",
+            "effect": 0.0687
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6186308744759081,
+        "p_base": 0.5751102694691252,
+        "q10": -0.10205447718821713,
+        "q50": 0.020894280384929863,
+        "q90": 0.13186438030392497,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.3589
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.2298
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": -0.0875
+          }
+        ]
+      }
+    },
+    "tmus": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.5773417967736884,
+        "p_base": 0.5413696728585078,
+        "q10": -0.04267989037664576,
+        "q50": 0.004238074047741739,
+        "q90": 0.04678774798299501,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.0851
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.0304
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": -0.0266
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6196334851956717,
+        "p_base": 0.5755828592611857,
+        "q10": -0.08364173268884437,
+        "q50": 0.01712451881419117,
+        "q90": 0.10807331096527747,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.1332
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.0471
+          },
+          {
+            "feature": "drawdown",
+            "label": "distanza dal massimo storico",
+            "effect": 0.042
+          }
+        ]
+      }
+    },
+    "panw": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.5910378070611862,
+        "p_base": 0.5587183500562788,
+        "q10": -0.12732202265274226,
+        "q50": 0.012642960306332919,
+        "q90": 0.13957652318201336,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.3633
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": -0.1837
+          },
+          {
+            "feature": "ret_5",
+            "label": "andamento dell'ultima settimana",
+            "effect": -0.0896
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6790409850627351,
+        "p_base": 0.6186258106945232,
+        "q10": -0.24951878953163795,
+        "q50": 0.05108561322760156,
+        "q90": 0.32240271531736137,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.5614
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": -0.286
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": -0.134
+          }
+        ]
+      }
+    },
+    "pep": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.576708264792306,
+        "p_base": 0.543959126719148,
+        "q10": -0.034583222933924844,
+        "q50": 0.0034340823818922975,
+        "q90": 0.037911791824976435,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.0949
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0334
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.033
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6255331280337325,
+        "p_base": 0.5916509121912424,
+        "q10": -0.06777432328506802,
+        "q50": 0.013875880339922902,
+        "q90": 0.08757106387425799,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.1467
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.0521
           },
           {
             "feature": "p_turb",
@@ -227,487 +539,123 @@
         ]
       }
     },
-    "msft": {
+    "pltr": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6018602926062677,
-        "p_base": 0.5718701855677792,
-        "q10": -0.046350228894257536,
-        "q50": 0.004600948841614143,
-        "q90": 0.05080676181631677,
+        "origin": "2026-12-07",
+        "p_up": 0.5739497615585718,
+        "p_base": 0.5393383227350655,
+        "q10": -0.10788742346602476,
+        "q50": 0.0107131223963799,
+        "q90": 0.11827138109110906,
         "drivers": [
           {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1117
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.1284
           },
           {
             "feature": "ret_5",
             "label": "andamento dell'ultima settimana",
-            "effect": 0.0741
+            "effect": -0.0382
           },
           {
             "feature": "mom_1m",
             "label": "andamento dell'ultimo mese",
-            "effect": -0.0574
+            "effect": 0.03
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6653038908098485,
-        "p_base": 0.6237022437052238,
-        "q10": -0.09081599989264831,
-        "q50": 0.0185986482692915,
-        "q90": 0.11734804077929269,
+        "origin": "2026-12-07",
+        "p_up": 0.6343875190239734,
+        "p_base": 0.5705933641317655,
+        "q10": -0.2114319168676035,
+        "q50": 0.04328783876093331,
+        "q90": 0.2731907453976599,
         "drivers": [
           {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1752
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.1984
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.1134
+            "effect": 0.0288
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0471
-          }
-        ]
-      }
-    },
-    "mu": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5627784103887464,
-        "p_base": 0.5332546922783985,
-        "q10": -0.2333273255446223,
-        "q50": 0.023161203596870655,
-        "q90": 0.2557615385509462,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2813
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.2266
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.109
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6589976070066084,
-        "p_base": 0.5695779232136142,
-        "q10": -0.4571682789302817,
-        "q50": 0.09362570504924832,
-        "q90": 0.5907307291922755,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.4406
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.3516
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.1455
-          }
-        ]
-      }
-    },
-    "ndx": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6146352562027478,
-        "p_base": 0.5850559637641531,
-        "q10": -0.07978860170837362,
-        "q50": 0.007920204136243982,
-        "q90": 0.08746020417509828,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1052
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0336
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0238
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6996236521036496,
-        "p_base": 0.6634091687820377,
-        "q10": -0.15633324402158358,
-        "q50": 0.032016241871385534,
-        "q90": 0.2020062534827521,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.165
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0607
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0472
-          }
-        ]
-      }
-    },
-    "nvda": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5954428475104946,
-        "p_base": 0.5619808519204988,
-        "q10": -0.2149189200535917,
-        "q50": 0.021333895858797892,
-        "q90": 0.23558318138825174,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.4047
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.3793
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.1025
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6653126367087691,
-        "p_base": 0.6215750870046801,
-        "q10": -0.42109989715570156,
-        "q50": 0.08623908653421895,
-        "q90": 0.5441249114913226,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.6335
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.5884
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.2605
-          }
-        ]
-      }
-    },
-    "lin": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6007256511023339,
-        "p_base": 0.5608035502958225,
-        "q10": -0.03051666629583754,
-        "q50": 0.003029232514990974,
-        "q90": 0.033450816380169585,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1714
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0403
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.019
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6661155480103537,
-        "p_base": 0.6175571243480977,
-        "q10": -0.05979261870247469,
-        "q50": 0.012245219847402797,
-        "q90": 0.0772611287228331,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.266
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0626
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.0254
-          }
-        ]
-      }
-    },
-    "pep": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5753249078501453,
-        "p_base": 0.5438504069004847,
-        "q10": -0.03460190022596408,
-        "q50": 0.003434752676745066,
-        "q90": 0.03792884188734437,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0895
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0336
-          },
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": 0.0302
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6183010621652898,
-        "p_base": 0.5915585424525648,
-        "q10": -0.06779699350300086,
-        "q50": 0.013884474512952298,
-        "q90": 0.08760399453519228,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1389
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0471
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.041
-          }
-        ]
-      }
-    },
-    "pltr": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5650981059400257,
-        "p_base": 0.5390360843203877,
-        "q10": -0.12546201847901728,
-        "q50": 0.012453969319213505,
-        "q90": 0.13752507898936173,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0947
-          },
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": -0.0227
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0216
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.624101984562764,
-        "p_base": 0.5709785154661441,
-        "q10": -0.24582313676844653,
-        "q50": 0.050343310238446036,
-        "q90": 0.3176407627741431,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.147
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0343
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0284
+            "effect": 0.0226
           }
         ]
       }
     },
     "qcom": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.58133147695032,
-        "p_base": 0.5381993591020388,
-        "q10": -0.12448862791171413,
-        "q50": 0.012357345843776334,
-        "q90": 0.13645809779235304,
+        "origin": "2026-12-07",
+        "p_up": 0.5867564563154626,
+        "p_base": 0.5383094092050238,
+        "q10": -0.11169151986970116,
+        "q50": 0.011090865687219056,
+        "q90": 0.1224416144789535,
         "drivers": [
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": 0.078
-          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0624
+            "effect": 0.1133
           },
           {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0443
+            "feature": "ret_5",
+            "label": "andamento dell'ultima settimana",
+            "effect": 0.069
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0334
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.5835146205924243,
-        "p_base": 0.5473609532301588,
-        "q10": -0.24391593070356646,
-        "q50": 0.04995272427540324,
-        "q90": 0.3151763633804171,
+        "origin": "2026-12-07",
+        "p_up": 0.5907038994769956,
+        "p_base": 0.5472274717375563,
+        "q10": -0.21888697853039074,
+        "q50": 0.04481416227912584,
+        "q90": 0.2828234152557197,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0981
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0688
+            "effect": 0.1772
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0599
+            "effect": 0.0837
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0471
           }
         ]
       }
     },
     "qqq": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6178184623578548,
-        "p_base": 0.5907070115625991,
-        "q10": -0.0811828173307808,
-        "q50": 0.008058600750584528,
-        "q90": 0.08898847237868864,
+        "origin": "2026-12-07",
+        "p_up": 0.6294798349287625,
+        "p_base": 0.5908047011070953,
+        "q10": -0.07141802527554979,
+        "q50": 0.007091744538005969,
+        "q90": 0.0782918732580447,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1045
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0336
-          },
-          {
-            "feature": "vol_rel",
-            "label": "volatilità rispetto alla sua mediana dell'ultimo anno",
-            "effect": 0.0238
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.7018627640573628,
-        "p_base": 0.6704996911171831,
-        "q10": -0.1590649907429152,
-        "q50": 0.03257568950716441,
-        "q90": 0.20553608441598473,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.164
-          },
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0606
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0472
-          }
-        ]
-      }
-    },
-    "sbux": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5734629402433694,
-        "p_base": 0.5506787563236069,
-        "q10": -0.05140526386052726,
-        "q50": 0.00510273616450823,
-        "q90": 0.0563478338591398,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1231
+            "effect": 0.1158
           },
           {
             "feature": "p_turb",
@@ -715,393 +663,497 @@
             "effect": -0.0334
           },
           {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.0171
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.027
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6191711124435418,
-        "p_base": 0.5941584006421181,
-        "q10": -0.10072054763504278,
-        "q50": 0.020627048550574005,
-        "q90": 0.13014621812413127,
+        "origin": "2026-12-07",
+        "p_up": 0.7062383922049859,
+        "p_base": 0.6703371125693143,
+        "q10": -0.13996116968780575,
+        "q50": 0.028655165388446088,
+        "q90": 0.18084353980332624,
         "drivers": [
           {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.191
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0469
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.181
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": -0.04
+            "effect": 0.0699
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0471
+          }
+        ]
+      }
+    },
+    "sbux": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.5824426457589047,
+        "p_base": 0.5507858687153816,
+        "q10": -0.047240750512923736,
+        "q50": 0.004690963284531261,
+        "q90": 0.051787582161543645,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.158
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0319
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.021
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6275794625186171,
+        "p_base": 0.5942501560475751,
+        "q10": -0.09257985884107345,
+        "q50": 0.018954479822135183,
+        "q90": 0.11962224540318839,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.2441
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0449
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": -0.0368
           }
         ]
       }
     },
     "spx": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.616580279232476,
-        "p_base": 0.596358059361045,
-        "q10": -0.05277356897445155,
-        "q50": 0.00523856077593026,
-        "q90": 0.05784770028210395,
+        "origin": "2026-12-07",
+        "p_up": 0.6230833387351412,
+        "p_base": 0.5964544186212196,
+        "q10": -0.0463138753037287,
+        "q50": 0.0045989254246651965,
+        "q90": 0.05077149699082743,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0776
+            "effect": 0.081
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "effect": -0.0334
           },
           {
             "feature": "vol_rel",
             "label": "volatilità rispetto alla sua mediana dell'ultimo anno",
-            "effect": 0.0228
+            "effect": 0.0194
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6873557853424005,
-        "p_base": 0.6678998329276298,
-        "q10": -0.10340152678107355,
-        "q50": 0.02117609924883503,
-        "q90": 0.13361044965303306,
+        "origin": "2026-12-07",
+        "p_up": 0.6889250825588947,
+        "p_base": 0.6677378687129816,
+        "q10": -0.09076341911268489,
+        "q50": 0.018582588239982642,
+        "q90": 0.11727522736201379,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1218
+            "effect": 0.1269
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0472
+            "effect": -0.0471
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.039
+            "effect": 0.0454
           }
         ]
       }
     },
-    "tmus": {
+    "lin": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5756290297192216,
-        "p_base": 0.541260343326197,
-        "q10": -0.04283497087495508,
-        "q50": 0.004252007257123106,
-        "q90": 0.046953514892400836,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0872
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0291
-          },
-          {
-            "feature": "dist_ma200",
-            "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0276
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6140407635913069,
-        "p_base": 0.5754866918262354,
-        "q10": -0.08392840344448589,
-        "q50": 0.0171881040489821,
-        "q90": 0.10844822191669483,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1369
-          },
-          {
-            "feature": "drawdown",
-            "label": "distanza dal massimo storico",
-            "effect": 0.0429
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0388
-          }
-        ]
-      }
-    },
-    "panw": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5585507442046065,
-        "p_base": 0.5585943628589066,
-        "q10": -0.14333043901020673,
-        "q50": 0.014227675527482865,
-        "q90": 0.15711153212280896,
+        "origin": "2026-12-07",
+        "p_up": 0.6084362573896179,
+        "p_base": 0.560908279261521,
+        "q10": -0.03124515224131,
+        "q50": 0.003102615017589051,
+        "q90": 0.034252438229238374,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.3807
+            "effect": 0.1919
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.2094
+            "effect": -0.0453
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.0205
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6726089569762436,
+        "p_base": 0.6176433507545694,
+        "q10": -0.06123255351705254,
+        "q50": 0.012536541042789602,
+        "q90": 0.07911845659707419,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.2966
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": -0.0701
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.0275
+          }
+        ]
+      }
+    },
+    "nvda": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.6167796295718695,
+        "p_base": 0.5618498988472083,
+        "q10": -0.21086776211731506,
+        "q50": 0.02093897576231324,
+        "q90": 0.2311633798638275,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.4341
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.4018
           },
           {
             "feature": "ret_5",
             "label": "andamento dell'ultima settimana",
-            "effect": -0.1853
+            "effect": 0.1206
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6799666946277246,
-        "p_base": 0.6185244338581225,
-        "q10": -0.2808335027527091,
-        "q50": 0.05751325257779342,
-        "q90": 0.3628794636646872,
+        "origin": "2026-12-07",
+        "p_up": 0.6695882654192293,
+        "p_base": 0.6214240690910534,
+        "q10": -0.41324719524964765,
+        "q50": 0.08460680024755353,
+        "q90": 0.5339558519655168,
         "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.5906
-          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.3271
+            "effect": 0.6776
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.6208
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": -0.156
+            "effect": 0.2957
           }
         ]
       }
     },
     "klac": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6045949407845166,
-        "p_base": 0.56786736004388,
-        "q10": -0.18287413565739663,
-        "q50": 0.01815297491914499,
-        "q90": 0.2004573197234258,
+        "origin": "2026-12-07",
+        "p_up": 0.6280430021788057,
+        "p_base": 0.5677350212577544,
+        "q10": -0.16257708250174785,
+        "q50": 0.01614375547893277,
+        "q90": 0.17822481493684134,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2125
+            "effect": 0.2544
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1415
+            "effect": -0.1792
           },
           {
             "feature": "dist_ma200",
             "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0555
+            "effect": 0.0622
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6628469235365729,
-        "p_base": 0.6076303930788943,
-        "q10": -0.3583131708393329,
-        "q50": 0.07338068889372851,
-        "q90": 0.46299494178465234,
+        "origin": "2026-12-07",
+        "p_up": 0.6639562846245233,
+        "p_base": 0.6074826702252689,
+        "q10": -0.3186097423386138,
+        "q50": 0.06523105573815889,
+        "q90": 0.41167499349186054,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.333
+            "effect": 0.3973
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.2195
+            "effect": -0.2769
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0938
+            "effect": 0.1172
           }
         ]
       }
     },
-    "tsla": {
+    "bkng": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5598813081012051,
-        "p_base": 0.5386018613591173,
-        "q10": -0.12641698707006352,
-        "q50": 0.012548764139812471,
-        "q90": 0.13857186695362486,
+        "origin": "2026-12-07",
+        "p_up": 0.5769512848254684,
+        "p_base": 0.5463131756833665,
+        "q10": -0.04981026344995068,
+        "q50": 0.004946113567197155,
+        "q90": 0.05460440579149483,
         "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2103
-          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0718
+            "effect": 0.1761
           },
           {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.0823
+          },
+          {
+            "feature": "dist_ma200",
+            "label": "distanza dalla media mobile a 200 sedute",
+            "effect": 0.0414
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.584491043483972,
-        "p_base": 0.5565549265312245,
-        "q10": -0.24769424786176594,
-        "q50": 0.050726504137522783,
-        "q90": 0.32005852199213314,
+        "origin": "2026-12-07",
+        "p_up": 0.6348824184277407,
+        "p_base": 0.5862161295825468,
+        "q10": -0.09761545083352471,
+        "q50": 0.019985449495325887,
+        "q90": 0.1261287234710086,
         "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.3264
-          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.1118
+            "effect": 0.2752
           },
           {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0472
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.1271
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": -0.0505
           }
         ]
       }
     },
     "intu": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5512662975714012,
-        "p_base": 0.5617453915955636,
-        "q10": -0.09651794663714058,
-        "q50": 0.009580840167763342,
-        "q90": 0.10579806060894589,
+        "origin": "2026-12-07",
+        "p_up": 0.55786704185374,
+        "p_base": 0.5616144939507864,
+        "q10": -0.0964100035700206,
+        "q50": 0.00957342510646121,
+        "q90": 0.10568928153906566,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1679
+            "effect": 0.1451
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0961
+            "effect": -0.0974
           },
           {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.0863
+            "feature": "mom_1m",
+            "label": "andamento dell'ultimo mese",
+            "effect": -0.069
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6399736408172584,
-        "p_base": 0.6073940423343894,
-        "q10": -0.1891117701151884,
-        "q50": 0.03872911491491738,
-        "q90": 0.2443610788578436,
+        "origin": "2026-12-07",
+        "p_up": 0.6469691782530061,
+        "p_base": 0.6072463753292386,
+        "q10": -0.18893909229782654,
+        "q50": 0.03868273572029748,
+        "q90": 0.24412781298256953,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2632
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1339
+            "effect": 0.2268
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.1284
+            "effect": -0.1306
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.1056
+          }
+        ]
+      }
+    },
+    "tsla": {
+      "h5": {
+        "origin": "2026-12-07",
+        "p_up": 0.594442475224502,
+        "p_base": 0.5387150679357589,
+        "q10": -0.12484897706801182,
+        "q50": 0.012397389143449535,
+        "q90": 0.1368654517020327,
+        "drivers": [
+          {
+            "feature": "ret_5",
+            "label": "andamento dell'ultima settimana",
+            "effect": 0.0936
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.0904
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.0367
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.5885166193844885,
+        "p_base": 0.5566585548402282,
+        "q10": -0.24467224902040605,
+        "q50": 0.050093349300249904,
+        "q90": 0.3161405102800184,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.1397
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.0577
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0471
           }
         ]
       }
     },
     "aapl": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6111786595386159,
-        "p_base": 0.5713992649179087,
-        "q10": -0.03230422356840701,
-        "q50": 0.003206674131974367,
-        "q90": 0.035410245680673295,
+        "origin": "2026-12-07",
+        "p_up": 0.6130016850181194,
+        "p_base": 0.571501499600504,
+        "q10": -0.031513753125663,
+        "q50": 0.0031292868395438656,
+        "q90": 0.03454689143364478,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1474
-          },
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": 0.0311
+            "effect": 0.1819
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0209
+            "effect": -0.0372
+          },
+          {
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": 0.0164
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6654317903287278,
-        "p_base": 0.6166117213700784,
-        "q10": -0.06329505666117664,
-        "q50": 0.012962501072692551,
-        "q90": 0.08178680958182864,
+        "origin": "2026-12-07",
+        "p_up": 0.6715967249032518,
+        "p_base": 0.6166981711704485,
+        "q10": -0.061758942951767065,
+        "q50": 0.012644312193488907,
+        "q90": 0.07979860330420149,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2287
+            "effect": 0.2811
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0322
+            "effect": -0.0575
           },
           {
             "feature": "p_turb",
@@ -1113,926 +1165,874 @@
     },
     "adbe": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5814442301236143,
-        "p_base": 0.562216312245434,
-        "q10": -0.057823374943662235,
-        "q50": 0.0057398290431791964,
-        "q90": 0.06338304056449225,
+        "origin": "2026-12-07",
+        "p_up": 0.583290709284093,
+        "p_base": 0.562320708640052,
+        "q10": -0.05816006587334627,
+        "q50": 0.0057752413049227316,
+        "q90": 0.06375786068666968,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1813
+            "effect": 0.1684
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1029
+            "effect": -0.0728
           },
           {
             "feature": "earn_soon",
             "label": "trimestrale nelle prossime sedute",
-            "effect": -0.0591
+            "effect": -0.0595
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6477868486806323,
-        "p_base": 0.5920312439415745,
-        "q10": -0.11329582912430428,
-        "q50": 0.023202401325223575,
-        "q90": 0.14639538838881283,
+        "origin": "2026-12-07",
+        "p_up": 0.6566063580528736,
+        "p_base": 0.5918872070872727,
+        "q10": -0.11397894043340608,
+        "q50": 0.023335653711699843,
+        "q90": 0.14727195476421837,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2841
+            "effect": 0.2632
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1596
+            "effect": -0.1124
           },
           {
             "feature": "drawdown",
             "label": "distanza dal massimo storico",
-            "effect": 0.1032
+            "effect": 0.1034
           }
         ]
       }
     },
     "adi": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5726833077336418,
-        "p_base": 0.5506787563236069,
-        "q10": -0.18045744349644274,
-        "q50": 0.017913082317452655,
-        "q90": 0.19780826477948882,
+        "origin": "2026-12-07",
+        "p_up": 0.5906944675357082,
+        "p_base": 0.5503150589225378,
+        "q10": -0.16767454280659402,
+        "q50": 0.016649928621288914,
+        "q90": 0.18381289602120537,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0615
+            "effect": 0.0843
           },
           {
             "feature": "earn_rx",
             "label": "reazione all'ultima trimestrale (se recente)",
-            "effect": -0.0487
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0454
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6247073214528969,
-        "p_base": 0.5773774977822741,
-        "q10": -0.35357804179540825,
-        "q50": 0.07241095889348888,
-        "q90": 0.45687643715112397,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0967
+            "effect": -0.0485
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0951
+            "effect": 0.044
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6287326319787999,
+        "p_base": 0.5770006286373672,
+        "q10": -0.32859946837697407,
+        "q50": 0.06727631766654231,
+        "q90": 0.4245826979821291,
+        "drivers": [
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": 0.132
+          },
+          {
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.1135
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0705
+            "effect": 0.0486
           }
         ]
       }
     },
     "amat": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5952003875007426,
-        "p_base": 0.5553879628223118,
-        "q10": -0.1838468755352374,
-        "q50": 0.01824953380398575,
-        "q90": 0.20152358766776413,
+        "origin": "2026-12-07",
+        "p_up": 0.6150536662826209,
+        "p_base": 0.5552585617473966,
+        "q10": -0.1634520695600253,
+        "q50": 0.016230640892908082,
+        "q90": 0.17918401782161422,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2885
+            "effect": 0.34
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.2355
+            "effect": -0.2852
           },
           {
             "feature": "dist_ma200",
             "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0758
+            "effect": 0.0806
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6443661931526339,
-        "p_base": 0.5809227589498468,
-        "q10": -0.36021910198032253,
-        "q50": 0.07377101375893573,
-        "q90": 0.46545769378341645,
+        "origin": "2026-12-07",
+        "p_up": 0.6441654027475906,
+        "p_base": 0.5807813469738511,
+        "q10": -0.3203244944850882,
+        "q50": 0.06558212815679486,
+        "q90": 0.41389062121736103,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.4518
+            "effect": 0.5308
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.3654
+            "effect": -0.4407
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.1815
+            "effect": 0.1967
           }
         ]
       }
     },
     "amd": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5625378574825409,
-        "p_base": 0.5252490412306,
-        "q10": -0.22948553177244854,
-        "q50": 0.02277984848757597,
-        "q90": 0.2515503597544932,
+        "origin": "2026-12-07",
+        "p_up": 0.584739021937719,
+        "p_base": 0.5251267350054004,
+        "q10": -0.20155459973062204,
+        "q50": 0.020014187262035223,
+        "q90": 0.22095384345621438,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0781
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.0668
+            "effect": 0.1577
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0521
+            "effect": 0.0635
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.0635
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6242453449532328,
-        "p_base": 0.5362524682384311,
-        "q10": -0.44964088691680815,
-        "q50": 0.09208413399779086,
-        "q90": 0.5810041974577466,
+        "origin": "2026-12-07",
+        "p_up": 0.6260763336331138,
+        "p_base": 0.5361216116241346,
+        "q10": -0.39499576508051515,
+        "q50": 0.08087006561437811,
+        "q90": 0.5103732165415523,
         "drivers": [
-          {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.1326
-          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1227
+            "effect": 0.2465
           },
           {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.0892
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.1639
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.0919
           }
         ]
       }
     },
     "amgn": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5593190303958396,
-        "p_base": 0.5410248830012617,
-        "q10": -0.05602940359388659,
-        "q50": 0.005561750733739353,
-        "q90": 0.0614165804790138,
+        "origin": "2026-12-07",
+        "p_up": 0.5694459048555716,
+        "p_base": 0.5411342679620859,
+        "q10": -0.05081572714825581,
+        "q50": 0.005045955192096573,
+        "q90": 0.055706643442697705,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1759
+            "effect": 0.2792
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.044
+            "effect": -0.1158
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "effect": -0.0334
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6040013772667447,
-        "p_base": 0.5705233261916336,
-        "q10": -0.10978082378786193,
-        "q50": 0.022482546365806166,
-        "q90": 0.14185346857239448,
+        "origin": "2026-12-07",
+        "p_up": 0.6178518243661377,
+        "p_base": 0.5703843715485203,
+        "q10": -0.09958590401744369,
+        "q50": 0.02038887325922651,
+        "q90": 0.12867474198165332,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.273
+            "effect": 0.4314
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0683
+            "effect": -0.18
           },
           {
-            "feature": "dist_ma50",
-            "label": "distanza dalla media mobile a 50 sedute",
-            "effect": -0.0542
+            "feature": "p_turb",
+            "label": "probabilità di fase agitata",
+            "effect": -0.0471
           }
         ]
       }
     },
     "amzn": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5728792751060164,
-        "p_base": 0.5497369150238659,
-        "q10": -0.06734421069011527,
-        "q50": 0.006684913441764955,
-        "q90": 0.07381929612572949,
+        "origin": "2026-12-07",
+        "p_up": 0.5817617646514267,
+        "p_base": 0.5496088442332724,
+        "q10": -0.06623229112523932,
+        "q50": 0.006576805883595909,
+        "q90": 0.07260702213986323,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0623
+            "effect": 0.0844
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0479
+            "effect": 0.0415
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "effect": -0.0334
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.658297946997746,
-        "p_base": 0.6265384526392819,
-        "q10": -0.1319504126885059,
-        "q50": 0.027022763802439207,
-        "q90": 0.1704999386376712,
+        "origin": "2026-12-07",
+        "p_up": 0.6626338296465024,
+        "p_base": 0.6266225568037188,
+        "q10": -0.12979844935820944,
+        "q50": 0.026574485207716804,
+        "q90": 0.16771230974476842,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.0966
+            "effect": 0.1305
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0754
+            "effect": 0.0653
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0472
+            "effect": -0.0471
           }
         ]
       }
     },
     "asml": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5868422636127667,
-        "p_base": 0.5570361850968586,
-        "q10": -0.11866851565552664,
-        "q50": 0.011779613233129232,
-        "q90": 0.13007838696462554,
+        "origin": "2026-12-07",
+        "p_up": 0.591610297678986,
+        "p_base": 0.5569063960223496,
+        "q10": -0.104281130117717,
+        "q50": 0.010355020767881576,
+        "q90": 0.11431798892340791,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.225
+            "effect": 0.241
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1569
+            "effect": -0.1626
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0533
+            "effect": 0.0487
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6428288093315101,
-        "p_base": 0.5917948931970697,
-        "q10": -0.23251233407324626,
-        "q50": 0.04761732651528485,
-        "q90": 0.3004411875965545,
+        "origin": "2026-12-07",
+        "p_up": 0.6478290193039704,
+        "p_base": 0.5916509121912424,
+        "q10": -0.20436449889687297,
+        "q50": 0.04184088007037441,
+        "q90": 0.26405894915769246,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.3524
+            "effect": 0.3764
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.2433
+            "effect": -0.2512
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.1355
+            "effect": 0.1256
           }
         ]
       }
     },
     "avgo": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5732970845747426,
-        "p_base": 0.5638645345199808,
-        "q10": -0.15140399928741133,
-        "q50": 0.015029096333620644,
-        "q90": 0.16596135797694686,
+        "origin": "2026-12-07",
+        "p_up": 0.5930274953110671,
+        "p_base": 0.5639685429150049,
+        "q10": -0.13652814092537263,
+        "q50": 0.013557119424066393,
+        "q90": 0.1496687126848517,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1235
+            "effect": 0.1616
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.0643
           },
           {
             "feature": "earn_soon",
             "label": "trimestrale nelle prossime sedute",
-            "effect": -0.0591
-          },
-          {
-            "feature": "dist_ma200",
-            "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0412
+            "effect": -0.0595
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6605212718182641,
-        "p_base": 0.6277202063618061,
-        "q10": -0.2966523771522428,
-        "q50": 0.060752876447164525,
-        "q90": 0.3833198477414281,
+        "origin": "2026-12-07",
+        "p_up": 0.6612893676851047,
+        "p_base": 0.6275677363878398,
+        "q10": -0.2675604404559005,
+        "q50": 0.05477939838435991,
+        "q90": 0.3457142954100209,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1936
+            "effect": 0.2525
+          },
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": -0.0993
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0583
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.0485
-          }
-        ]
-      }
-    },
-    "bkng": {
-      "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5603748676851479,
-        "p_base": 0.5462050101498371,
-        "q10": -0.049874574656479057,
-        "q50": 0.004950792519606201,
-        "q90": 0.054669970261479774,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2176
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1478
-          },
-          {
-            "feature": "dist_ma200",
-            "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0395
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6154024552053832,
-        "p_base": 0.5863588260734582,
-        "q10": -0.09772140234694382,
-        "q50": 0.02001283906779793,
-        "q90": 0.12627086770144272,
-        "drivers": [
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.3409
-          },
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.2292
-          },
-          {
-            "feature": "rs_12m",
-            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0517
+            "effect": 0.0725
           }
         ]
       }
     },
     "cmcsa": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5681148268225208,
-        "p_base": 0.5344319939030747,
-        "q10": -0.03737589293680141,
-        "q50": 0.0037101126664161052,
-        "q90": 0.04096955150846065,
+        "origin": "2026-12-07",
+        "p_up": 0.5638331232034872,
+        "p_base": 0.5345429308622742,
+        "q10": -0.04112099266981059,
+        "q50": 0.004083276932376199,
+        "q90": 0.045078809361198936,
         "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.0632
+          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0838
-          },
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": 0.0535
+            "effect": 0.0586
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0289
+            "effect": -0.0312
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6204784272983486,
-        "p_base": 0.586595176817963,
-        "q10": -0.07323219690413922,
-        "q50": 0.014997576129950651,
-        "q90": 0.09462710137885945,
+        "origin": "2026-12-07",
+        "p_up": 0.6273237534263435,
+        "p_base": 0.5866887193746073,
+        "q10": -0.08058668957290167,
+        "q50": 0.01649903986205436,
+        "q90": 0.10412589603175541,
         "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.0977
+          },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1316
+            "effect": 0.0919
           },
           {
             "feature": "drawdown",
             "label": "distanza dal massimo storico",
-            "effect": 0.068
-          },
-          {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0406
+            "effect": 0.0647
           }
         ]
       }
     },
     "cost": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.6005446357992987,
-        "p_base": 0.5775212333662252,
-        "q10": -0.028734560116730624,
-        "q50": 0.0028523320000204597,
-        "q90": 0.03149736229087405,
+        "origin": "2026-12-07",
+        "p_up": 0.6034639834043835,
+        "p_base": 0.577622026907472,
+        "q10": -0.028082219151735546,
+        "q50": 0.002788538656957063,
+        "q90": 0.030785078894991748,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2726
+            "effect": 0.2862
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.1221
+            "effect": -0.1214
           },
           {
             "feature": "earn_soon",
             "label": "trimestrale nelle prossime sedute",
-            "effect": -0.0591
+            "effect": -0.0595
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6797174789784551,
-        "p_base": 0.6331562734854176,
-        "q10": -0.056300861305986126,
-        "q50": 0.011530125946154622,
-        "q90": 0.07274924876953308,
+        "origin": "2026-12-07",
+        "p_up": 0.6865822279330882,
+        "p_base": 0.6332388138925656,
+        "q10": -0.05503400891779908,
+        "q50": 0.011267472478590954,
+        "q90": 0.07110932985529153,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.423
+            "effect": 0.4422
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.1905
+            "effect": -0.1888
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": -0.0625
+            "effect": -0.0538
           }
         ]
       }
     },
     "crwd": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5416324042576409,
-        "p_base": 0.559152071638012,
-        "q10": -0.14499344988881954,
-        "q50": 0.014392754064484295,
-        "q90": 0.15893444000532198,
+        "origin": "2026-12-07",
+        "p_up": 0.5843717065213159,
+        "p_base": 0.5593904806742879,
+        "q10": -0.14020326099086633,
+        "q50": 0.013922055482581356,
+        "q90": 0.15369755600928672,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2813
-          },
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": -0.1593
+            "effect": 0.232
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.1291
-          }
-        ]
-      },
-      "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.667884917497398,
-        "p_base": 0.6076962247396562,
-        "q10": -0.2840919115972075,
-        "q50": 0.05818055789941087,
-        "q90": 0.36708982191006023,
-        "drivers": [
-          {
-            "feature": "rs_3m",
-            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.4364
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.2014
+            "effect": -0.0777
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.087
+            "effect": 0.0597
+          }
+        ]
+      },
+      "h21": {
+        "origin": "2026-12-07",
+        "p_up": 0.6702864750352305,
+        "p_base": 0.6073595370992664,
+        "q10": -0.2747627412913693,
+        "q50": 0.0562539725257311,
+        "q90": 0.35502037352239973,
+        "drivers": [
+          {
+            "feature": "rs_3m",
+            "label": "forza rispetto al Nasdaq 100 a 3 mesi",
+            "effect": 0.3586
+          },
+          {
+            "feature": "mom_3m",
+            "label": "andamento degli ultimi 3 mesi",
+            "effect": -0.1207
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.08
           }
         ]
       }
     },
     "csco": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5669955870755483,
-        "p_base": 0.5619808519204988,
-        "q10": -0.1042816439406886,
-        "q50": 0.010351502470141476,
-        "q90": 0.11430823044252386,
+        "origin": "2026-12-07",
+        "p_up": 0.5757145108994787,
+        "p_base": 0.5620853037436302,
+        "q10": -0.09126017617013313,
+        "q50": 0.009062051959501227,
+        "q90": 0.10004379312718109,
         "drivers": [
-          {
-            "feature": "ret_5",
-            "label": "andamento dell'ultima settimana",
-            "effect": -0.0912
-          },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.082
+            "effect": 0.1061
+          },
+          {
+            "feature": "ret_5",
+            "label": "andamento dell'ultima settimana",
+            "effect": -0.0901
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "effect": -0.0334
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6405103764090557,
-        "p_base": 0.5977036618096908,
-        "q10": -0.2043235166438646,
-        "q50": 0.041844402128435876,
-        "q90": 0.26401696167674615,
+        "origin": "2026-12-07",
+        "p_up": 0.6448783178241725,
+        "p_base": 0.5975582845919986,
+        "q10": -0.17884674006885332,
+        "q50": 0.03661646246090161,
+        "q90": 0.23108750540225553,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1272
-          },
-          {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.0505
+            "effect": 0.164
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0472
+            "effect": -0.0471
+          },
+          {
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.0415
           }
         ]
       }
     },
     "gild": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5642695291239316,
-        "p_base": 0.5351383748778805,
-        "q10": -0.0463384955185978,
-        "q50": 0.004599784129757529,
-        "q90": 0.05079390028711471,
+        "origin": "2026-12-07",
+        "p_up": 0.5777592905025857,
+        "p_base": 0.5352491455515398,
+        "q10": -0.039552076809088524,
+        "q50": 0.0039274850234997175,
+        "q90": 0.04335888835741502,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2144
+            "effect": 0.2474
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.075
+            "effect": -0.0901
           },
           {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0325
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.0309
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6070268199344573,
-        "p_base": 0.5667417142795561,
-        "q10": -0.09079301018433238,
-        "q50": 0.01859394009562951,
-        "q90": 0.11731833459060179,
+        "origin": "2026-12-07",
+        "p_up": 0.6244849377457056,
+        "p_base": 0.5668399481080666,
+        "q10": -0.07751201342271151,
+        "q50": 0.01586954131044797,
+        "q90": 0.10015311329501828,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.3326
+            "effect": 0.3824
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.1169
+            "effect": -0.1401
           },
           {
-            "feature": "p_turb",
-            "label": "probabilità di fase agitata",
-            "effect": -0.0456
+            "feature": "rs_12m",
+            "label": "forza rispetto al Nasdaq 100 a 12 mesi",
+            "effect": 0.0415
           }
         ]
       }
     },
     "googl": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5689891139817,
-        "p_base": 0.5568007247719233,
-        "q10": -0.07723783674014045,
-        "q50": 0.007667002816513792,
-        "q90": 0.08466418544375426,
+        "origin": "2026-12-07",
+        "p_up": 0.586187950336792,
+        "p_base": 0.5566709911259277,
+        "q10": -0.07622205873153111,
+        "q50": 0.007568780662855491,
+        "q90": 0.08355828572201211,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.1612
+            "effect": 0.1548
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.0779
+            "effect": -0.0559
           },
           {
             "feature": "dist_ma200",
             "label": "distanza dalla media mobile a 200 sedute",
-            "effect": 0.0446
+            "effect": 0.0424
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6400761146016642,
-        "p_base": 0.6069213408453797,
-        "q10": -0.151335420351506,
-        "q50": 0.03099271336691947,
-        "q90": 0.19554830756422178,
+        "origin": "2026-12-07",
+        "p_up": 0.6386462681579601,
+        "p_base": 0.6070100804332084,
+        "q10": -0.14937585371364212,
+        "q50": 0.03058269520576661,
+        "q90": 0.19300823369063674,
         "drivers": [
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": 0.2526
+            "effect": 0.2419
           },
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": -0.1208
+            "effect": -0.0863
           },
           {
             "feature": "dist_ma50",
             "label": "distanza dalla media mobile a 50 sedute",
-            "effect": 0.0769
+            "effect": 0.0674
           }
         ]
       }
     },
     "hon": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5824789231212554,
-        "p_base": 0.5542106611976356,
-        "q10": -0.06234975346903032,
-        "q50": 0.006189139360082067,
-        "q90": 0.06834462632393948,
+        "origin": "2026-12-07",
+        "p_up": 0.5917744445739849,
+        "p_base": 0.5543169421617092,
+        "q10": -0.05169697830873354,
+        "q50": 0.005133462625686577,
+        "q90": 0.056672713337495656,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1738
+            "effect": 0.1845
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0422
+            "effect": -0.0393
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "effect": -0.0334
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6366760178361011,
-        "p_base": 0.6045578334003313,
-        "q10": -0.12216455753148679,
-        "q50": 0.025018671150320925,
-        "q90": 0.15785513010851804,
+        "origin": "2026-12-07",
+        "p_up": 0.6426006165388557,
+        "p_base": 0.6046471314729059,
+        "q10": -0.10131293221142298,
+        "q50": 0.020742459033333525,
+        "q90": 0.13090623156291376,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2697
+            "effect": 0.2852
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0656
+            "effect": -0.0608
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0472
+            "effect": -0.0471
           }
         ]
       }
     },
     "isrg": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5617631743217674,
-        "p_base": 0.5438504069004847,
-        "q10": -0.05994882313097198,
-        "q50": 0.005950811353485009,
-        "q90": 0.0657128486880277,
+        "origin": "2026-12-07",
+        "p_up": 0.5704297908913774,
+        "p_base": 0.543959126719148,
+        "q10": -0.05835388664172524,
+        "q50": 0.005794487529810642,
+        "q90": 0.06397033633233694,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2025
+            "effect": 0.2541
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0654
+            "effect": -0.0955
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0404
+            "effect": -0.0389
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6324982345990933,
-        "p_base": 0.5960492065981569,
-        "q10": -0.1174603113060625,
-        "q50": 0.024055265791989446,
-        "q90": 0.15177653075873968,
+        "origin": "2026-12-07",
+        "p_up": 0.6401600455465339,
+        "p_base": 0.5959042203197868,
+        "q10": -0.11435877985556098,
+        "q50": 0.02341342072012925,
+        "q90": 0.14776274450120447,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.3143
+            "effect": 0.3927
           },
           {
             "feature": "mom_3m",
             "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.1019
+            "effect": -0.1484
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": -0.0539
+            "effect": -0.0521
           }
         ]
       }
     },
     "txn": {
       "h5": {
-        "origin": "2026-12-04",
-        "p_up": 0.5923267023489488,
-        "p_base": 0.5558588834721824,
-        "q10": -0.14761957949045315,
-        "q50": 0.014653436443769409,
-        "q90": 0.1618130696119496,
+        "origin": "2026-12-07",
+        "p_up": 0.609263099915113,
+        "p_base": 0.5557293715402403,
+        "q10": -0.13264397480430365,
+        "q50": 0.013171425283581258,
+        "q90": 0.1454107030228563,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.1602
+            "effect": 0.1473
           },
           {
             "feature": "rs_12m",
             "label": "forza rispetto al Nasdaq 100 a 12 mesi",
-            "effect": 0.0385
+            "effect": 0.0383
           },
           {
             "feature": "p_turb",
             "label": "probabilità di fase agitata",
-            "effect": -0.0336
+            "effect": -0.0334
           }
         ]
       },
       "h21": {
-        "origin": "2026-12-04",
-        "p_up": 0.6367782081209674,
-        "p_base": 0.585177072350934,
-        "q10": -0.2892374004396496,
-        "q50": 0.059234327469390474,
-        "q90": 0.3737385736192969,
+        "origin": "2026-12-07",
+        "p_up": 0.6426955064858875,
+        "p_base": 0.5850346551023955,
+        "q10": -0.25994846250678916,
+        "q50": 0.05322094836889113,
+        "q90": 0.33587887434078634,
         "drivers": [
           {
             "feature": "rs_3m",
             "label": "forza rispetto al Nasdaq 100 a 3 mesi",
-            "effect": 0.2486
+            "effect": 0.2277
           },
           {
             "feature": "rs_12m",
@@ -2040,9 +2040,9 @@
             "effect": 0.0514
           },
           {
-            "feature": "mom_3m",
-            "label": "andamento degli ultimi 3 mesi",
-            "effect": -0.0484
+            "feature": "dist_ma50",
+            "label": "distanza dalla media mobile a 50 sedute",
+            "effect": 0.0499
           }
         ]
       }
