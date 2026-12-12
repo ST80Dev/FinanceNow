@@ -4,69 +4,69 @@
   "asset_class": "stock",
   "benchmark": "ndx",
   "model_version": "0.1.0",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "data_period": {
     "first": "2010-01-04",
-    "last": "2026-12-10",
-    "sessions": 4261
+    "last": "2026-12-11",
+    "sessions": 4262
   },
   "features_latest": {
-    "ret": -0.0198,
-    "rv_5": 0.4963,
-    "rv_21": 0.39996,
-    "rv_63": 0.3844,
-    "park_21": 0.36499,
-    "gk_21": 0.36859,
-    "park_63": 0.33628,
-    "gk_63": 0.33616,
-    "atr_pct": 0.04426,
-    "mom_1m": -0.14858,
-    "mom_3m": -0.21212,
-    "mom_6m": -0.06994,
-    "mom_12m": -0.52335,
-    "dist_ma50": -0.15276,
-    "dist_ma200": -0.1783,
-    "vol_z": 3.78263,
-    "skew_63": 0.31224,
-    "kurt_63": 0.11801,
-    "drawdown": -0.70362,
-    "beta_63": -0.05808,
-    "corr_63": -0.04837,
-    "beta_252": -0.06882,
-    "corr_252": -0.03881,
-    "rs_3m": -0.08953,
-    "rs_12m": -0.53541
+    "ret": 0.01879,
+    "rv_5": 0.53836,
+    "rv_21": 0.40838,
+    "rv_63": 0.37066,
+    "park_21": 0.37462,
+    "gk_21": 0.37428,
+    "park_63": 0.33816,
+    "gk_63": 0.33637,
+    "atr_pct": 0.04361,
+    "mom_1m": -0.13358,
+    "mom_3m": -0.24498,
+    "mom_6m": 0.01879,
+    "mom_12m": -0.5011,
+    "dist_ma50": -0.13115,
+    "dist_ma200": -0.15846,
+    "vol_z": 2.06333,
+    "skew_63": 0.21381,
+    "kurt_63": 0.11423,
+    "drawdown": -0.698,
+    "beta_63": -0.03079,
+    "corr_63": -0.02668,
+    "beta_252": -0.06389,
+    "corr_252": -0.03603,
+    "rs_3m": -0.14337,
+    "rs_12m": -0.5217
   },
   "regime": {
     "available": true,
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "current": "turbolento",
     "probabilities": {
       "calmo": 0.0001,
-      "normale": 0.0059,
-      "turbolento": 0.994
+      "normale": 0.0014,
+      "turbolento": 0.9986
     },
-    "days_in_state": 2,
+    "days_in_state": 3,
     "states": [
       {
         "label": "calmo",
-        "share_of_days": 0.3106,
+        "share_of_days": 0.3105,
         "ret_ann": 0.2487,
         "vol_ann": 0.183,
         "expected_duration_days": 37.9
       },
       {
         "label": "normale",
-        "share_of_days": 0.3453,
+        "share_of_days": 0.3452,
         "ret_ann": 0.1375,
         "vol_ann": 0.2715,
         "expected_duration_days": 19.3
       },
       {
         "label": "turbolento",
-        "share_of_days": 0.3441,
-        "ret_ann": -0.0098,
-        "vol_ann": 0.4614,
+        "share_of_days": 0.3443,
+        "ret_ann": -0.0058,
+        "vol_ann": 0.4612,
         "expected_duration_days": 30.0
       }
     ],
@@ -3574,7 +3574,8 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "state": [
       0,
@@ -7059,6 +7060,7 @@
       1,
       1,
       1,
+      2,
       2,
       2
     ],
@@ -10546,7 +10548,8 @@
       0.008,
       0.015,
       0.923,
-      0.994
+      0.994,
+      0.999
     ]
   },
   "anomalies": {
@@ -10559,7 +10562,7 @@
       "rendimento": 79,
       "volume": 29
     },
-    "count_last_365_days": 32,
+    "count_last_365_days": 31,
     "recent": [
       {
         "date": "2025-04-03",
@@ -10873,7 +10876,7 @@
         "value": -0.04634
       }
     ],
-    "count_last_365_days_earnings": 6
+    "count_last_365_days_earnings": 5
   },
   "earnings": {
     "available": true,
@@ -10881,19 +10884,19 @@
       "date": "2027-03-11",
       "timing": "dopo la chiusura",
       "reaction_session": "2027-03-12",
-      "sessions_until": 66
+      "sessions_until": 65
     },
     "n_reactions": 68,
     "typical_move": 0.042374245535687693,
-    "typical_day_move": 0.00985661514590408,
-    "move_ratio": 4.299066658121102,
+    "typical_day_move": 0.009862115087729606,
+    "move_ratio": 4.296669138287538,
     "share_up": 0.47058823529411764,
     "last": {
       "date": "2026-12-09",
       "session": "2026-12-10",
       "reaction": -0.019800713533556724,
       "reaction_vs_bench": 0.013224361068000512,
-      "sessions_ago": 0
+      "sessions_ago": 1
     },
     "history": [
       {
