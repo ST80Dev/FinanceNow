@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T12:05:59+00:00",
+  "generated": "2026-12-15T16:18:55+00:00",
   "min_sessions_verdict": 63,
   "strategies": [
     {
@@ -8,11 +8,11 @@
       "kind": "buy_hold",
       "is_benchmark": true,
       "start": "2026-11-19",
-      "as_of": "2026-12-11",
-      "n_sessions": 16,
-      "return": 0.007201,
-      "day_return": 0.005916,
-      "cash_share": 0.0099,
+      "as_of": "2026-12-14",
+      "n_sessions": 17,
+      "return": -0.002575,
+      "day_return": -0.009776,
+      "cash_share": 0.01,
       "decision_as_of": "2026-12-11",
       "weights": [
         {
@@ -38,7 +38,8 @@
           "2026-12-08",
           "2026-12-09",
           "2026-12-10",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-14"
         ],
         "returns": [
           0.0,
@@ -56,12 +57,13 @@
           0.011171,
           0.017429,
           0.001285,
-          0.007201
+          0.007201,
+          -0.002575
         ]
       },
       "last_run": {
-        "as_of": "2026-12-11",
-        "blocked": null,
+        "as_of": "2026-12-14",
+        "blocked": "mercato aperto: gli ordini si inviano solo a mercato chiuso",
         "n_orders": 0,
         "has_account": true
       }
@@ -72,11 +74,11 @@
       "kind": "assess_rule",
       "is_benchmark": false,
       "start": "2026-11-19",
-      "as_of": "2026-12-11",
-      "n_sessions": 16,
-      "return": -0.005943,
-      "day_return": -0.00151,
-      "cash_share": 0.8551,
+      "as_of": "2026-12-14",
+      "n_sessions": 17,
+      "return": -0.009788,
+      "day_return": -0.003845,
+      "cash_share": 0.8584,
       "decision_as_of": "2026-12-11",
       "weights": [
         {
@@ -102,7 +104,8 @@
           "2026-12-08",
           "2026-12-09",
           "2026-12-10",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-14"
         ],
         "returns": [
           0.0,
@@ -120,12 +123,13 @@
           -4.7e-05,
           -0.001802,
           -0.004433,
-          -0.005943
+          -0.005943,
+          -0.009788
         ]
       },
       "last_run": {
-        "as_of": "2026-12-11",
-        "blocked": null,
+        "as_of": "2026-12-14",
+        "blocked": "mercato aperto: gli ordini si inviano solo a mercato chiuso",
         "n_orders": 0,
         "has_account": true
       }
@@ -136,11 +140,11 @@
       "kind": "indication",
       "is_benchmark": false,
       "start": "2026-11-20",
-      "as_of": "2026-12-11",
-      "n_sessions": 15,
-      "return": -0.010783,
-      "day_return": -0.001244,
-      "cash_share": 0.8017,
+      "as_of": "2026-12-14",
+      "n_sessions": 16,
+      "return": -0.008779,
+      "day_return": 0.002004,
+      "cash_share": 0.8001,
       "decision_as_of": "2026-12-11",
       "weights": [
         {
@@ -165,7 +169,8 @@
           "2026-12-08",
           "2026-12-09",
           "2026-12-10",
-          "2026-12-11"
+          "2026-12-11",
+          "2026-12-14"
         ],
         "returns": [
           0.0,
@@ -182,12 +187,13 @@
           -0.011474,
           -0.012787,
           -0.009539,
-          -0.010783
+          -0.010783,
+          -0.008779
         ]
       },
       "last_run": {
-        "as_of": "2026-12-11",
-        "blocked": null,
+        "as_of": "2026-12-14",
+        "blocked": "mercato aperto: gli ordini si inviano solo a mercato chiuso",
         "n_orders": 0,
         "has_account": true
       }
@@ -197,7 +203,7 @@
     {
       "strategy": "regola_assess",
       "benchmark": "bench_qqq",
-      "n_sessions": 16,
+      "n_sessions": 17,
       "dates": [
         "2026-11-19",
         "2026-11-20",
@@ -214,7 +220,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ],
       "excess": [
         0.0,
@@ -232,7 +239,8 @@
         -0.011218,
         -0.019231,
         -0.005718,
-        -0.013144
+        -0.013144,
+        -0.007213
       ],
       "verdict": "presto"
     }
