@@ -1,53 +1,53 @@
 {
   "series": "live",
-  "generated": "2026-12-17T02:48:42+00:00",
+  "generated": "2026-12-18T01:46:56+00:00",
   "note": "previsioni di direzione registrate da daily.yml prima di conoscere l'esito; mai ricalcolate",
-  "n_logged": 1894,
+  "n_logged": 1898,
   "first_origin": "2026-10-23",
   "horizons": {
     "h5": {
-      "n": 791,
-      "n_dates": 33,
+      "n": 793,
+      "n_dates": 34,
       "first_origin": "2026-10-23",
-      "last_origin": "2026-12-09",
-      "up_rate": 0.39823008849557523,
+      "last_origin": "2026-12-10",
+      "up_rate": 0.39974779319041615,
       "brier": {
-        "modello": 0.2700943663200291,
-        "freq_storica": 0.26726803529683313,
+        "modello": 0.2697502789156002,
+        "freq_storica": 0.2670157270517768,
         "moneta": 0.25
       },
       "logloss": {
-        "modello": 0.7338505930133354,
-        "freq_storica": 0.7279767035605695,
+        "modello": 0.7331475046174892,
+        "freq_storica": 0.7274668226510114,
         "moneta": 0.6931471805599453
       },
-      "skill_vs_freq_storica": -0.010574893552298459,
-      "dm_vs_freq_storica": 0.5685194178990971,
+      "skill_vs_freq_storica": -0.010241164046839835,
+      "dm_vs_freq_storica": 0.3078531609755376,
       "accuracy": {
-        "modello": 0.404551201011378,
-        "freq_storica": 0.39823008849557523
+        "modello": 0.4060529634300126,
+        "freq_storica": 0.39974779319041615
       },
       "calls": {
         "ottimista": {
           "n": 80,
-          "share": 0.1011378002528445,
+          "share": 0.1008827238335435,
           "up_rate": 0.6375,
           "base_rate": 0.5508200249999999,
           "mean_ret": 0.03090322390003023
         },
         "pessimista": {
           "n": 1,
-          "share": 0.0012642225031605564,
+          "share": 0.0012610340479192938,
           "up_rate": 0.0,
           "base_rate": 0.565213,
           "mean_ret": -0.027738863553628975
         },
         "neutro": {
-          "n": 710,
-          "share": 0.8975979772439949,
-          "up_rate": 0.37183098591549296,
-          "base_rate": 0.5581611492957745,
-          "mean_ret": -0.01253585696199986
+          "n": 712,
+          "share": 0.8978562421185372,
+          "up_rate": 0.37359550561797755,
+          "base_rate": 0.5582536853932584,
+          "mean_ret": -0.01239344643172606
         }
       },
       "calibration": [
@@ -68,57 +68,57 @@
         {
           "from": 0.6,
           "to": 0.65,
-          "n": 187,
-          "p_mean": 0.6138418021390374,
-          "up_rate": 0.45454545454545453
+          "n": 189,
+          "p_mean": 0.6140593492063492,
+          "up_rate": 0.4603174603174603
         }
       ],
-      "coverage_80": 0.7964601769911505,
+      "coverage_80": 0.7969735182849937,
       "verdict": "nessun vantaggio dimostrato"
     },
     "h21": {
-      "n": 219,
-      "n_dates": 17,
+      "n": 221,
+      "n_dates": 18,
       "first_origin": "2026-10-23",
-      "last_origin": "2026-11-16",
-      "up_rate": 0.2328767123287671,
+      "last_origin": "2026-11-17",
+      "up_rate": 0.23529411764705882,
       "brier": {
-        "modello": 0.3424237381705936,
-        "freq_storica": 0.3349021989109315,
+        "modello": 0.34187653404686424,
+        "freq_storica": 0.3344119581659004,
         "moneta": 0.25
       },
       "logloss": {
-        "modello": 0.8859821097356785,
-        "freq_storica": 0.8688169748179518,
+        "modello": 0.8848542366192353,
+        "freq_storica": 0.8678204768353142,
         "moneta": 0.6931471805599453
       },
-      "skill_vs_freq_storica": -0.022458912733691827,
-      "dm_vs_freq_storica": 1.8605608326614795,
+      "skill_vs_freq_storica": -0.022321498076515178,
+      "dm_vs_freq_storica": 1.8039191175453537,
       "accuracy": {
-        "modello": 0.2328767123287671,
-        "freq_storica": 0.2328767123287671
+        "modello": 0.23529411764705882,
+        "freq_storica": 0.23529411764705882
       },
       "calls": {
         "ottimista": {
           "n": 35,
-          "share": 0.1598173515981735,
+          "share": 0.1583710407239819,
           "up_rate": 0.22857142857142856,
           "base_rate": 0.5915182857142859,
           "mean_ret": -0.08063923920418481
         },
         "pessimista": {
           "n": 14,
-          "share": 0.0639269406392694,
+          "share": 0.06334841628959276,
           "up_rate": 0.2857142857142857,
           "base_rate": 0.6250944285714286,
           "mean_ret": -0.09250149696389298
         },
         "neutro": {
-          "n": 170,
-          "share": 0.776255707762557,
-          "up_rate": 0.22941176470588234,
-          "base_rate": 0.6247719647058823,
-          "mean_ret": -0.06324125028968755
+          "n": 172,
+          "share": 0.7782805429864253,
+          "up_rate": 0.23255813953488372,
+          "base_rate": 0.6252832325581396,
+          "mean_ret": -0.06258266748357885
         }
       },
       "calibration": [
@@ -139,12 +139,12 @@
         {
           "from": 0.65,
           "to": 1.0,
-          "n": 68,
-          "p_mean": 0.6842599705882354,
-          "up_rate": 0.11764705882352941
+          "n": 70,
+          "p_mean": 0.6845796142857143,
+          "up_rate": 0.12857142857142856
         }
       ],
-      "coverage_80": 0.7077625570776256,
+      "coverage_80": 0.7104072398190046,
       "verdict": "nessun vantaggio dimostrato"
     }
   }

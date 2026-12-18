@@ -1,4 +1,4 @@
-**Mercato (Nasdaq 100): in tempesta — movimenti ampi e nervosi da 33 sedute.**
+**Mercato (Nasdaq 100): in tempesta — movimenti ampi e nervosi da 34 sedute.**
 
 Titoli: 28 in tempesta, 2 sotto pressione, 3 in ripresa; 3 su 36 tranquilli o nella norma.
 
@@ -25,14 +25,14 @@ Titoli: 28 in tempesta, 2 sotto pressione, 3 in ripresa; 3 su 36 tranquilli o ne
 | Lam Research (LRCX) | 🔴 In tempesta: movimenti ampi e nervosi da 301 sedute | alto | In discesa | Più favorevole del solito (non affidabile) | – |
 | Meta Platforms (META) | 🔴 In tempesta: movimenti ampi e nervosi da 18 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
 | Microsoft (MSFT) | 🔴 In tempesta: movimenti ampi e nervosi da 30 sedute | alto | In discesa | Come al solito (non affidabile) | – |
-| Nasdaq 100 (NDX) | 🔴 In tempesta: movimenti ampi e nervosi da 33 sedute | alto | In discesa | Come al solito (non affidabile) | – |
+| Nasdaq 100 (NDX) | 🔴 In tempesta: movimenti ampi e nervosi da 34 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | NVIDIA (NVDA) | 🔴 In tempesta: movimenti ampi e nervosi da 29 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Palo Alto Networks (PANW) | 🔴 In tempesta: movimenti ampi e nervosi da 182 sedute | alto | In salita | Come al solito (non affidabile) | – |
 | PepsiCo (PEP) | 🔴 In tempesta: movimenti ampi e nervosi da 49 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
 | Qualcomm (QCOM) | 🔴 In tempesta: movimenti ampi e nervosi da 33 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Invesco QQQ Trust (QQQ) | 🔴 In tempesta: movimenti ampi e nervosi da 33 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Starbucks (SBUX) | 🔴 In tempesta: movimenti ampi e nervosi da 30 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
-| S&P 500 (SPX) | 🔴 In tempesta: movimenti ampi e nervosi da 29 sedute | alto | In discesa | Come al solito (non affidabile) | – |
+| S&P 500 (SPX) | 🔴 In tempesta: movimenti ampi e nervosi da 30 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Tesla (TSLA) | 🔴 In tempesta: movimenti ampi e nervosi da 17 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Texas Instruments (TXN) | 🔴 In tempesta: movimenti ampi e nervosi da 36 sedute | alto | Senza direzione chiara | Più favorevole del solito (non affidabile) | – |
 | Netflix (NFLX) | 🟠 Sotto pressione: a -55% dal massimo | normale | In discesa | Come al solito (non affidabile) | – |
@@ -46,12 +46,12 @@ Titoli: 28 in tempesta, 2 sotto pressione, 3 in ripresa; 3 su 36 tranquilli o ne
 
 ---
 
-### Sintesi del 2026-12-16
+### Sintesi del 2026-12-17
 
 **26 strumenti con segnali; priorità alta: ADI, NDX, NVDA, GILD.**
 
 - Mercato agitato quasi ovunque: 21 strumenti su 39 si muovono più che nel 90% della loro storia (singolarmente segnalati solo i casi estremi).
-- Nasdaq 100: fase agitata da 33 sedute, oscillazione tipica ±12% al mese.
+- Nasdaq 100: fase agitata da 34 sedute, oscillazione tipica ±12% al mese.
 - Azioni: 28 su 36 in fase agitata (NVDA, GOOGL, MSFT, AMZN, META, AVGO, TSLA, MU, AMD, CSCO, ASML, PEP, ADBE, QCOM, INTU, TXN, AMAT, ISRG, AMGN, LRCX, KLAC, PANW, ADI, CRWD, HON, GILD, CMCSA, SBUX), 3 in fase calma.
 - Il titolo tipico oggi si muove più che nel 90% della sua storia (50% = nella media).
 
@@ -61,7 +61,7 @@ Titoli: 28 in tempesta, 2 sotto pressione, 3 in ripresa; 3 su 36 tranquilli o ne
 
 **Nasdaq 100 (NDX)**
 - 🔴 Giorno insolito il 16/12 per volume: ×0,2 la mediana, circa 9 volte lo scarto tipico dell'ultimo anno.
-- 🟠 Giorno insolito il 10/12 per escursione high-low: +4,0%, circa 4 volte lo scarto tipico dell'ultimo anno.
+- 🔴 Giorno insolito il 17/12 per volume: ×0,2 la mediana, circa 8 volte lo scarto tipico dell'ultimo anno.
 
 **NVIDIA (NVDA)**
 - 🔴 Si muove molto più del solito: oscillazione tipica di ±36% al mese, più ampia che nel 99% della sua storia.
@@ -140,7 +140,7 @@ Titoli: 28 in tempesta, 2 sotto pressione, 3 in ripresa; 3 su 36 tranquilli o ne
 - 🟠 Giorno insolito il 10/12 per escursione high-low: +4,0%, circa 4 volte lo scarto tipico dell'ultimo anno.
 
 **S&P 500 (SPX)**
-- 🟠 Giorno insolito il 10/12 per escursione high-low: +3,2%, circa 5 volte lo scarto tipico dell'ultimo anno.
+- 🟠 Giorno insolito il 17/12 per rendimento: +3,1%, circa 4 volte lo scarto tipico dell'ultimo anno.
 
 **Tesla (TSLA)**
 - 🟠 È a -26% dal suo massimo storico (per tornarci servirebbe +35%).
