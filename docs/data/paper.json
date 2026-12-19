@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T01:47:52+00:00",
+  "generated": "2026-12-19T01:42:46+00:00",
   "min_sessions_verdict": 63,
   "strategies": [
     {
@@ -8,12 +8,12 @@
       "kind": "buy_hold",
       "is_benchmark": true,
       "start": "2026-11-19",
-      "as_of": "2026-12-17",
-      "n_sessions": 19,
-      "return": 0.039239,
-      "day_return": 0.024562,
-      "cash_share": 0.0096,
-      "decision_as_of": "2026-12-17",
+      "as_of": "2026-12-18",
+      "n_sessions": 20,
+      "return": 0.067433,
+      "day_return": 0.028194,
+      "cash_share": 0.0094,
+      "decision_as_of": "2026-12-18",
       "weights": [
         {
           "symbol": "QQQ",
@@ -41,7 +41,8 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-16",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-18"
         ],
         "returns": [
           0.0,
@@ -62,11 +63,12 @@
           0.007201,
           -0.002575,
           0.014677,
-          0.039239
+          0.039239,
+          0.067433
         ]
       },
       "last_run": {
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -78,12 +80,12 @@
       "kind": "assess_rule",
       "is_benchmark": false,
       "start": "2026-11-19",
-      "as_of": "2026-12-17",
-      "n_sessions": 19,
-      "return": -0.009754,
-      "day_return": 0.000536,
-      "cash_share": 0.8584,
-      "decision_as_of": "2026-12-17",
+      "as_of": "2026-12-18",
+      "n_sessions": 20,
+      "return": -0.008852,
+      "day_return": 0.000902,
+      "cash_share": 1.0,
+      "decision_as_of": "2026-12-18",
       "weights": [
         {
           "symbol": "CASH",
@@ -111,7 +113,8 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-16",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-18"
         ],
         "returns": [
           0.0,
@@ -132,13 +135,14 @@
           -0.005943,
           -0.009788,
           -0.01029,
-          -0.009754
+          -0.009754,
+          -0.008852
         ]
       },
       "last_run": {
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "blocked": null,
-        "n_orders": 1,
+        "n_orders": 0,
         "has_account": true
       }
     },
@@ -148,12 +152,12 @@
       "kind": "indication",
       "is_benchmark": false,
       "start": "2026-11-20",
-      "as_of": "2026-12-17",
-      "n_sessions": 18,
-      "return": -0.016935,
-      "day_return": -0.00477,
-      "cash_share": 0.8067,
-      "decision_as_of": "2026-12-17",
+      "as_of": "2026-12-18",
+      "n_sessions": 19,
+      "return": -0.021773,
+      "day_return": -0.004838,
+      "cash_share": 0.8107,
+      "decision_as_of": "2026-12-18",
       "weights": [
         {
           "symbol": "PSQ",
@@ -180,7 +184,8 @@
           "2026-12-11",
           "2026-12-14",
           "2026-12-16",
-          "2026-12-17"
+          "2026-12-17",
+          "2026-12-18"
         ],
         "returns": [
           0.0,
@@ -200,11 +205,12 @@
           -0.010783,
           -0.008779,
           -0.012165,
-          -0.016935
+          -0.016935,
+          -0.021773
         ]
       },
       "last_run": {
-        "as_of": "2026-12-17",
+        "as_of": "2026-12-18",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -215,7 +221,7 @@
     {
       "strategy": "regola_assess",
       "benchmark": "bench_qqq",
-      "n_sessions": 19,
+      "n_sessions": 20,
       "dates": [
         "2026-11-19",
         "2026-11-20",
@@ -235,7 +241,8 @@
         "2026-12-11",
         "2026-12-14",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "excess": [
         0.0,
@@ -256,7 +263,8 @@
         -0.013144,
         -0.007213,
         -0.024968,
-        -0.048993
+        -0.048993,
+        -0.076286
       ],
       "verdict": "presto"
     }
@@ -270,7 +278,7 @@
       "share": null,
       "close_all": true,
       "sent": "accettato",
-      "status": null
+      "status": "filled"
     },
     {
       "as_of": "2026-11-19",
