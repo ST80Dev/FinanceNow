@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T01:42:46+00:00",
+  "generated": "2026-12-22T03:34:50+00:00",
   "min_sessions_verdict": 63,
   "strategies": [
     {
@@ -8,12 +8,12 @@
       "kind": "buy_hold",
       "is_benchmark": true,
       "start": "2026-11-19",
-      "as_of": "2026-12-18",
-      "n_sessions": 20,
-      "return": 0.067433,
-      "day_return": 0.028194,
+      "as_of": "2026-12-21",
+      "n_sessions": 21,
+      "return": 0.063508,
+      "day_return": -0.003925,
       "cash_share": 0.0094,
-      "decision_as_of": "2026-12-18",
+      "decision_as_of": "2026-12-21",
       "weights": [
         {
           "symbol": "QQQ",
@@ -42,7 +42,8 @@
           "2026-12-14",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "returns": [
           0.0,
@@ -64,11 +65,12 @@
           -0.002575,
           0.014677,
           0.039239,
-          0.067433
+          0.067433,
+          0.063508
         ]
       },
       "last_run": {
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -80,17 +82,17 @@
       "kind": "assess_rule",
       "is_benchmark": false,
       "start": "2026-11-19",
-      "as_of": "2026-12-18",
-      "n_sessions": 20,
-      "return": -0.008852,
-      "day_return": 0.000902,
+      "as_of": "2026-12-21",
+      "n_sessions": 21,
+      "return": -0.008856,
+      "day_return": -4e-06,
       "cash_share": 1.0,
-      "decision_as_of": "2026-12-18",
+      "decision_as_of": "2026-12-21",
       "weights": [
         {
-          "symbol": "CASH",
-          "weight": 1.0,
-          "reason": "nessuno dei 10 titoli rispetta la regola: tutto in liquidità"
+          "symbol": "AAPL",
+          "weight": 0.15,
+          "reason": "Nella norma, rischio normale"
         }
       ],
       "series": {
@@ -114,7 +116,8 @@
           "2026-12-14",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "returns": [
           0.0,
@@ -136,13 +139,14 @@
           -0.009788,
           -0.01029,
           -0.009754,
-          -0.008852
+          -0.008852,
+          -0.008856
         ]
       },
       "last_run": {
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "blocked": null,
-        "n_orders": 0,
+        "n_orders": 1,
         "has_account": true
       }
     },
@@ -152,12 +156,12 @@
       "kind": "indication",
       "is_benchmark": false,
       "start": "2026-11-20",
-      "as_of": "2026-12-18",
-      "n_sessions": 19,
-      "return": -0.021773,
-      "day_return": -0.004838,
-      "cash_share": 0.8107,
-      "decision_as_of": "2026-12-18",
+      "as_of": "2026-12-21",
+      "n_sessions": 20,
+      "return": -0.021704,
+      "day_return": 6.9e-05,
+      "cash_share": 0.8106,
+      "decision_as_of": "2026-12-21",
       "weights": [
         {
           "symbol": "PSQ",
@@ -185,7 +189,8 @@
           "2026-12-14",
           "2026-12-16",
           "2026-12-17",
-          "2026-12-18"
+          "2026-12-18",
+          "2026-12-21"
         ],
         "returns": [
           0.0,
@@ -206,11 +211,12 @@
           -0.008779,
           -0.012165,
           -0.016935,
-          -0.021773
+          -0.021773,
+          -0.021704
         ]
       },
       "last_run": {
-        "as_of": "2026-12-18",
+        "as_of": "2026-12-21",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -221,7 +227,7 @@
     {
       "strategy": "regola_assess",
       "benchmark": "bench_qqq",
-      "n_sessions": 20,
+      "n_sessions": 21,
       "dates": [
         "2026-11-19",
         "2026-11-20",
@@ -242,7 +248,8 @@
         "2026-12-14",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ],
       "excess": [
         0.0,
@@ -264,12 +271,23 @@
         -0.007213,
         -0.024968,
         -0.048993,
-        -0.076286
+        -0.076286,
+        -0.072364
       ],
       "verdict": "presto"
     }
   ],
   "orders": [
+    {
+      "as_of": "2026-12-21",
+      "strategy": "regola_assess",
+      "symbol": "AAPL",
+      "side": "buy",
+      "share": 0.15,
+      "close_all": false,
+      "sent": "accettato",
+      "status": null
+    },
     {
       "as_of": "2026-12-17",
       "strategy": "regola_assess",
