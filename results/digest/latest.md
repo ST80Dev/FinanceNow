@@ -1,4 +1,4 @@
-**Mercato (Nasdaq 100): in tempesta — movimenti ampi e nervosi da 36 sedute.**
+**Mercato (Nasdaq 100): in tempesta — movimenti ampi e nervosi da 37 sedute.**
 
 Titoli: 28 in tempesta, 4 sotto pressione; 4 su 36 tranquilli o nella norma.
 
@@ -24,13 +24,13 @@ Titoli: 28 in tempesta, 4 sotto pressione; 4 su 36 tranquilli o nella norma.
 | Meta Platforms (META) | 🔴 In tempesta: movimenti ampi e nervosi da 21 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
 | Microsoft (MSFT) | 🔴 In tempesta: movimenti ampi e nervosi da 33 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
 | Micron Technology (MU) | 🔴 In tempesta: movimenti ampi e nervosi da 38 sedute | alto | Senza direzione chiara | Più favorevole del solito (non affidabile) | Reazione all'ultima trimestrale (18/12): -6,2%, -7,6% rispetto al Nasdaq 100. |
-| Nasdaq 100 (NDX) | 🔴 In tempesta: movimenti ampi e nervosi da 36 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
+| Nasdaq 100 (NDX) | 🔴 In tempesta: movimenti ampi e nervosi da 37 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | NVIDIA (NVDA) | 🔴 In tempesta: movimenti ampi e nervosi da 32 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Palo Alto Networks (PANW) | 🔴 In tempesta: movimenti ampi e nervosi da 185 sedute | alto | In salita | Come al solito (non affidabile) | – |
 | PepsiCo (PEP) | 🔴 In tempesta: movimenti ampi e nervosi da 52 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
 | Qualcomm (QCOM) | 🔴 In tempesta: movimenti ampi e nervosi da 36 sedute | alto | In discesa | Come al solito (non affidabile) | – |
 | Invesco QQQ Trust (QQQ) | 🔴 In tempesta: movimenti ampi e nervosi da 36 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
-| S&P 500 (SPX) | 🔴 In tempesta: movimenti ampi e nervosi da 32 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
+| S&P 500 (SPX) | 🔴 In tempesta: movimenti ampi e nervosi da 33 sedute | alto | Senza direzione chiara | Come al solito (non affidabile) | – |
 | Tesla (TSLA) | 🔴 In tempesta: movimenti ampi e nervosi da 20 sedute | alto | In salita | Come al solito (non affidabile) | – |
 | Texas Instruments (TXN) | 🔴 In tempesta: movimenti ampi e nervosi da 39 sedute | alto | In salita | Più favorevole del solito (non affidabile) | – |
 | Amazon (AMZN) | 🔴 In tempesta: movimenti ampi e nervosi da 37 sedute | normale | In salita | Come al solito (non affidabile) | – |
@@ -46,12 +46,12 @@ Titoli: 28 in tempesta, 4 sotto pressione; 4 su 36 tranquilli o nella norma.
 
 ---
 
-### Sintesi del 2026-12-21
+### Sintesi del 2026-12-22
 
 **27 strumenti con segnali; priorità alta: NDX, NVDA, GILD, MU, TXN, ADI.**
 
 - Mercato agitato quasi ovunque: 22 strumenti su 39 si muovono più che nel 90% della loro storia (singolarmente segnalati solo i casi estremi).
-- Nasdaq 100: fase agitata da 36 sedute, oscillazione tipica ±12% al mese.
+- Nasdaq 100: fase agitata da 37 sedute, oscillazione tipica ±11% al mese.
 - Azioni: 28 su 36 in fase agitata (NVDA, GOOGL, MSFT, AMZN, META, AVGO, TSLA, MU, AMD, CSCO, ASML, PEP, ADBE, QCOM, INTU, TXN, AMAT, ISRG, AMGN, LRCX, KLAC, PANW, ADI, CRWD, HON, GILD, CMCSA, SBUX), 1 in fase calma.
 - Il titolo tipico oggi si muove più che nel 92% della sua storia (50% = nella media).
 
@@ -59,6 +59,7 @@ Titoli: 28 in tempesta, 4 sotto pressione; 4 su 36 tranquilli o nella norma.
 - 🔴 Giorno insolito il 16/12 per volume: ×0,2 la mediana, circa 9 volte lo scarto tipico dell'ultimo anno.
 - 🔴 Giorno insolito il 17/12 per volume: ×0,2 la mediana, circa 8 volte lo scarto tipico dell'ultimo anno.
 - 🔴 Giorno insolito il 21/12 per volume: ×0,2 la mediana, circa 9 volte lo scarto tipico dell'ultimo anno.
+- 🔴 Giorno insolito il 22/12 per volume: ×0,2 la mediana, circa 10 volte lo scarto tipico dell'ultimo anno.
 - 🟠 Giorno insolito il 18/12 per volume: ×0,4 la mediana, circa 5 volte lo scarto tipico dell'ultimo anno.
 
 **NVIDIA (NVDA)**
@@ -86,6 +87,11 @@ Titoli: 28 in tempesta, 4 sotto pressione; 4 su 36 tranquilli o nella norma.
 **Analog Devices (ADI)**
 - 🔴 Si muove molto più del solito: oscillazione tipica di ±29% al mese, più ampia che nel 99% della sua storia.
 
+**S&P 500 (SPX)**
+- 🟠 Giorno insolito il 17/12 per rendimento: +3,1%, circa 4 volte lo scarto tipico dell'ultimo anno.
+- 🟠 Giorno insolito il 21/12 per volume: ×0,6 la mediana, circa 5 volte lo scarto tipico dell'ultimo anno.
+- 🟠 Giorno insolito il 22/12 per volume: ×0,5 la mediana, circa 5 volte lo scarto tipico dell'ultimo anno.
+
 **Apple (AAPL)**
 - 🟠 Giorno insolito il 18/12 per volume: ×3,5 la mediana, circa 5 volte lo scarto tipico dell'ultimo anno.
 - ⚪ È passato a una fase normale 1 seduta fa (il modello ne è sicuro al 98%); prima era in fase calma.
@@ -99,10 +105,6 @@ Titoli: 28 in tempesta, 4 sotto pressione; 4 su 36 tranquilli o nella norma.
 **Alphabet (classe A) (GOOGL)**
 - 🟠 Giorno insolito il 21/12 per gap di apertura: +4,2%, circa 5 volte lo scarto tipico dell'ultimo anno.
 - 🟠 È a -28% dal suo massimo storico (per tornarci servirebbe +38%).
-
-**S&P 500 (SPX)**
-- 🟠 Giorno insolito il 17/12 per rendimento: +3,1%, circa 4 volte lo scarto tipico dell'ultimo anno.
-- 🟠 Giorno insolito il 21/12 per volume: ×0,6 la mediana, circa 5 volte lo scarto tipico dell'ultimo anno.
 
 **T-Mobile US (TMUS)**
 - 🟠 È a -36% dal suo massimo storico (per tornarci servirebbe +56%).

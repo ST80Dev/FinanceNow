@@ -1,15 +1,15 @@
 {
-  "run_started": "2026-12-22T03:26:18+00:00",
-  "run_finished": "2026-12-22T03:27:59+00:00",
+  "run_started": "2026-12-23T02:41:48+00:00",
+  "run_finished": "2026-12-23T02:43:25+00:00",
   "mode": "daily",
-  "requests": 41,
+  "requests": 39,
   "max_requests": 200,
   "disabled_sources": {
     "stooq": "STOOQ_API_KEY assente (senza chiave Stooq restituisce una pagina anti-bot)"
   },
   "summary": {
-    "updated": 37,
-    "refreshed": 2
+    "updated": 2,
+    "up_to_date": 37
   },
   "missing": [],
   "stale": [],
@@ -21,18 +21,18 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4268,
+      "rows": 4269,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     },
     "qqq": {
       "id": "qqq",
       "warnings": [
-        "close sovrapposti diversi (max 1.74e-03): nuovo aggiustamento"
+        "scartate 1 barre con prezzi mancanti"
       ],
-      "status": "refreshed",
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
@@ -43,66 +43,78 @@
       "status": "updated",
       "source": "yahoo",
       "new_rows": 1,
-      "rows": 4268,
+      "rows": 4269,
       "first_date": "2010-01-04",
-      "last_date": "2026-12-21"
+      "last_date": "2026-12-22"
     },
     "nvda": {
       "id": "nvda",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "aapl": {
       "id": "aapl",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "googl": {
       "id": "googl",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "msft": {
       "id": "msft",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "amzn": {
       "id": "amzn",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "meta": {
       "id": "meta",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 3669,
       "first_date": "2012-05-18",
       "last_date": "2026-12-21"
@@ -110,301 +122,359 @@
     "avgo": {
       "id": "avgo",
       "warnings": [
-        "close sovrapposti diversi (max 1.84e-03): nuovo aggiustamento"
+        "scartate 1 barre con prezzi mancanti"
       ],
-      "status": "refreshed",
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "tsla": {
       "id": "tsla",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4146,
       "first_date": "2010-06-29",
       "last_date": "2026-12-21"
     },
     "mu": {
       "id": "mu",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "amd": {
       "id": "amd",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "cost": {
       "id": "cost",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "nflx": {
       "id": "nflx",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "pltr": {
       "id": "pltr",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 1564,
       "first_date": "2020-09-30",
       "last_date": "2026-12-21"
     },
     "csco": {
       "id": "csco",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "tmus": {
       "id": "tmus",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "asml": {
       "id": "asml",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "pep": {
       "id": "pep",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "lin": {
       "id": "lin",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "adbe": {
       "id": "adbe",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "qcom": {
       "id": "qcom",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "intu": {
       "id": "intu",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "txn": {
       "id": "txn",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "amat": {
       "id": "amat",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "isrg": {
       "id": "isrg",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "bkng": {
       "id": "bkng",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "amgn": {
       "id": "amgn",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "lrcx": {
       "id": "lrcx",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "klac": {
       "id": "klac",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "panw": {
       "id": "panw",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 3626,
       "first_date": "2012-07-20",
       "last_date": "2026-12-21"
     },
     "adi": {
       "id": "adi",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "crwd": {
       "id": "crwd",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 1893,
       "first_date": "2019-06-12",
       "last_date": "2026-12-21"
     },
     "meli": {
       "id": "meli",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "hon": {
       "id": "hon",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "gild": {
       "id": "gild",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "cmcsa": {
       "id": "cmcsa",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"
     },
     "sbux": {
       "id": "sbux",
-      "warnings": [],
-      "status": "updated",
+      "warnings": [
+        "scartate 1 barre con prezzi mancanti"
+      ],
+      "status": "up_to_date",
       "source": "yahoo",
-      "new_rows": 2,
+      "new_rows": 0,
       "rows": 4268,
       "first_date": "2010-01-04",
       "last_date": "2026-12-21"

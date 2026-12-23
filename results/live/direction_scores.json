@@ -1,8 +1,8 @@
 {
   "series": "live",
-  "generated": "2026-12-22T03:33:43+00:00",
+  "generated": "2026-12-23T02:50:30+00:00",
   "note": "previsioni di direzione registrate da daily.yml prima di conoscere l'esito; mai ricalcolate",
-  "n_logged": 2054,
+  "n_logged": 2058,
   "first_origin": "2026-10-23",
   "horizons": {
     "h5": {
@@ -77,48 +77,48 @@
       "verdict": "nessun vantaggio dimostrato"
     },
     "h21": {
-      "n": 284,
-      "n_dates": 20,
+      "n": 286,
+      "n_dates": 21,
       "first_origin": "2026-10-23",
-      "last_origin": "2026-11-19",
-      "up_rate": 0.30985915492957744,
+      "last_origin": "2026-11-20",
+      "up_rate": 0.3146853146853147,
       "brier": {
-        "modello": 0.31971926473270773,
-        "freq_storica": 0.31506540704975705,
+        "modello": 0.3180734355849965,
+        "freq_storica": 0.3136371115627413,
         "moneta": 0.25
       },
       "logloss": {
-        "modello": 0.838598627863216,
-        "freq_storica": 0.8278139199712449,
+        "modello": 0.835133215680983,
+        "freq_storica": 0.8248557965580542,
         "moneta": 0.6931471805599453
       },
-      "skill_vs_freq_storica": -0.014771084285415403,
-      "dm_vs_freq_storica": 1.3743554821516375,
+      "skill_vs_freq_storica": -0.014144767499453703,
+      "dm_vs_freq_storica": 0.871711445848044,
       "accuracy": {
-        "modello": 0.30985915492957744,
-        "freq_storica": 0.30985915492957744
+        "modello": 0.3146853146853147,
+        "freq_storica": 0.3146853146853147
       },
       "calls": {
         "ottimista": {
-          "n": 54,
-          "share": 0.19014084507042253,
-          "up_rate": 0.3888888888888889,
-          "base_rate": 0.5927961111111111,
-          "mean_ret": -0.019225619772853832
+          "n": 55,
+          "share": 0.19230769230769232,
+          "up_rate": 0.4,
+          "base_rate": 0.5941064,
+          "mean_ret": -0.01844401078912516
         },
         "pessimista": {
           "n": 15,
-          "share": 0.0528169014084507,
+          "share": 0.05244755244755245,
           "up_rate": 0.26666666666666666,
           "base_rate": 0.625073,
           "mean_ret": -0.09521292786329524
         },
         "neutro": {
-          "n": 215,
-          "share": 0.7570422535211268,
-          "up_rate": 0.2930232558139535,
-          "base_rate": 0.6220974790697673,
-          "mean_ret": -0.04608142536070776
+          "n": 216,
+          "share": 0.7552447552447552,
+          "up_rate": 0.2962962962962963,
+          "base_rate": 0.6223163009259259,
+          "mean_ret": -0.0458100119725739
         }
       },
       "calibration": [
@@ -139,12 +139,12 @@
         {
           "from": 0.65,
           "to": 1.0,
-          "n": 91,
-          "p_mean": 0.6830446153846154,
-          "up_rate": 0.25274725274725274
+          "n": 93,
+          "p_mean": 0.6836167956989246,
+          "up_rate": 0.26881720430107525
         }
       ],
-      "coverage_80": 0.7535211267605634,
+      "coverage_80": 0.7552447552447552,
       "verdict": "nessun vantaggio dimostrato"
     }
   }
