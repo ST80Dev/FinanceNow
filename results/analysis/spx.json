@@ -4,63 +4,63 @@
   "asset_class": "index",
   "benchmark": null,
   "model_version": "0.1.0",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "data_period": {
     "first": "2010-01-04",
-    "last": "2026-12-22",
-    "sessions": 4269
+    "last": "2026-12-23",
+    "sessions": 4270
   },
   "features_latest": {
-    "ret": -0.00424,
-    "rv_5": 0.20644,
-    "rv_21": 0.25833,
-    "rv_63": 0.22067,
-    "park_21": 0.15821,
-    "gk_21": 0.15689,
-    "park_63": 0.1471,
-    "gk_63": 0.13625,
-    "atr_pct": 0.01725,
-    "mom_1m": 0.05732,
-    "mom_3m": -0.05166,
-    "mom_6m": -0.00547,
-    "mom_12m": 0.06836,
-    "dist_ma50": -0.01383,
-    "dist_ma200": -0.00911,
-    "vol_z": -1.66789,
-    "skew_63": -0.0937,
-    "kurt_63": 3.16851,
-    "drawdown": -0.06406
+    "ret": 0.00822,
+    "rv_5": 0.20819,
+    "rv_21": 0.20599,
+    "rv_63": 0.2214,
+    "park_21": 0.15437,
+    "gk_21": 0.15044,
+    "park_63": 0.1474,
+    "gk_63": 0.13643,
+    "atr_pct": 0.01664,
+    "mom_1m": 0.01933,
+    "mom_3m": -0.04319,
+    "mom_6m": 0.00284,
+    "mom_12m": 0.07016,
+    "dist_ma50": -0.00446,
+    "dist_ma200": -0.0013,
+    "vol_z": -2.38661,
+    "skew_63": -0.11808,
+    "kurt_63": 3.09213,
+    "drawdown": -0.05634
   },
   "regime": {
     "available": true,
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "current": "turbolento",
     "probabilities": {
       "calmo": 0.0,
-      "normale": 0.0,
-      "turbolento": 1.0
+      "normale": 0.0023,
+      "turbolento": 0.9977
     },
-    "days_in_state": 33,
+    "days_in_state": 34,
     "states": [
       {
         "label": "calmo",
-        "share_of_days": 0.4224,
+        "share_of_days": 0.4223,
         "ret_ann": 0.0955,
         "vol_ann": 0.0943,
         "expected_duration_days": 38.2
       },
       {
         "label": "normale",
-        "share_of_days": 0.3508,
+        "share_of_days": 0.3507,
         "ret_ann": 0.1875,
         "vol_ann": 0.1377,
         "expected_duration_days": 24.3
       },
       {
         "label": "turbolento",
-        "share_of_days": 0.2268,
-        "ret_ann": 0.0372,
-        "vol_ann": 0.2868,
+        "share_of_days": 0.227,
+        "ret_ann": 0.0398,
+        "vol_ann": 0.2867,
         "expected_duration_days": 51.3
       }
     ],
@@ -3576,7 +3576,8 @@
       "2026-12-17",
       "2026-12-18",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "state": [
       0,
@@ -7038,6 +7039,7 @@
       1,
       1,
       1,
+      2,
       2,
       2,
       2,
@@ -10564,7 +10566,8 @@
       1.0,
       1.0,
       1.0,
-      1.0
+      1.0,
+      0.998
     ]
   },
   "anomalies": {
@@ -10573,17 +10576,11 @@
     "count_by_kind": {
       "gap": 220,
       "range": 149,
-      "volume": 132,
+      "volume": 133,
       "rendimento": 100
     },
-    "count_last_365_days": 39,
+    "count_last_365_days": 40,
     "recent": [
-      {
-        "date": "2025-04-14",
-        "kind": "gap",
-        "z": 4.18,
-        "value": 0.01455
-      },
       {
         "date": "2025-04-16",
         "kind": "range",
@@ -10877,6 +10874,12 @@
         "kind": "volume",
         "z": -5.29,
         "value": -0.66823
+      },
+      {
+        "date": "2026-12-23",
+        "kind": "volume",
+        "z": -7.11,
+        "value": -0.89765
       }
     ],
     "count_last_365_days_earnings": 0
