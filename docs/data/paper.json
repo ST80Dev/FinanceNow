@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T03:06:01+00:00",
+  "generated": "2026-12-25T02:56:12+00:00",
   "min_sessions_verdict": 63,
   "strategies": [
     {
@@ -8,12 +8,12 @@
       "kind": "buy_hold",
       "is_benchmark": true,
       "start": "2026-11-19",
-      "as_of": "2026-12-23",
-      "n_sessions": 23,
-      "return": 0.063944,
-      "day_return": 0.017762,
+      "as_of": "2026-12-24",
+      "n_sessions": 24,
+      "return": 0.068179,
+      "day_return": 0.004235,
       "cash_share": 0.0094,
-      "decision_as_of": "2026-12-23",
+      "decision_as_of": "2026-12-24",
       "weights": [
         {
           "symbol": "QQQ",
@@ -45,7 +45,8 @@
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "returns": [
           0.0,
@@ -70,11 +71,12 @@
           0.067433,
           0.063508,
           0.046182,
-          0.063944
+          0.063944,
+          0.068179
         ]
       },
       "last_run": {
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -86,17 +88,32 @@
       "kind": "assess_rule",
       "is_benchmark": false,
       "start": "2026-11-19",
-      "as_of": "2026-12-23",
-      "n_sessions": 23,
-      "return": -0.010123,
-      "day_return": 0.00027,
-      "cash_share": 1.0,
-      "decision_as_of": "2026-12-23",
+      "as_of": "2026-12-24",
+      "n_sessions": 24,
+      "return": -0.009182,
+      "day_return": 0.000941,
+      "cash_share": 0.8492,
+      "decision_as_of": "2026-12-24",
       "weights": [
         {
           "symbol": "AAPL",
           "weight": 0.15,
           "reason": "Nella norma, rischio normale"
+        },
+        {
+          "symbol": "AMZN",
+          "weight": 0.15,
+          "reason": "In ripresa, rischio normale"
+        },
+        {
+          "symbol": "META",
+          "weight": 0.15,
+          "reason": "In ripresa, rischio normale"
+        },
+        {
+          "symbol": "TSLA",
+          "weight": 0.15,
+          "reason": "In ripresa, rischio normale"
         }
       ],
       "series": {
@@ -123,7 +140,8 @@
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "returns": [
           0.0,
@@ -148,13 +166,14 @@
           -0.008852,
           -0.008856,
           -0.010393,
-          -0.010123
+          -0.010123,
+          -0.009182
         ]
       },
       "last_run": {
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "blocked": null,
-        "n_orders": 1,
+        "n_orders": 3,
         "has_account": true
       }
     },
@@ -164,12 +183,12 @@
       "kind": "indication",
       "is_benchmark": false,
       "start": "2026-11-20",
-      "as_of": "2026-12-23",
-      "n_sessions": 22,
-      "return": -0.02433,
-      "day_return": -0.003801,
-      "cash_share": 0.8128,
-      "decision_as_of": "2026-12-23",
+      "as_of": "2026-12-24",
+      "n_sessions": 23,
+      "return": -0.02516,
+      "day_return": -0.00083,
+      "cash_share": 0.8135,
+      "decision_as_of": "2026-12-24",
       "weights": [
         {
           "symbol": "PSQ",
@@ -200,7 +219,8 @@
           "2026-12-18",
           "2026-12-21",
           "2026-12-22",
-          "2026-12-23"
+          "2026-12-23",
+          "2026-12-24"
         ],
         "returns": [
           0.0,
@@ -224,11 +244,12 @@
           -0.021773,
           -0.021704,
           -0.020529,
-          -0.02433
+          -0.02433,
+          -0.02516
         ]
       },
       "last_run": {
-        "as_of": "2026-12-23",
+        "as_of": "2026-12-24",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -239,7 +260,7 @@
     {
       "strategy": "regola_assess",
       "benchmark": "bench_qqq",
-      "n_sessions": 23,
+      "n_sessions": 24,
       "dates": [
         "2026-11-19",
         "2026-11-20",
@@ -263,7 +284,8 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "excess": [
         0.0,
@@ -288,12 +310,43 @@
         -0.076286,
         -0.072364,
         -0.056575,
-        -0.074067
+        -0.074067,
+        -0.077361
       ],
       "verdict": "presto"
     }
   ],
   "orders": [
+    {
+      "as_of": "2026-12-24",
+      "strategy": "regola_assess",
+      "symbol": "TSLA",
+      "side": "buy",
+      "share": 0.15,
+      "close_all": false,
+      "sent": "accettato",
+      "status": null
+    },
+    {
+      "as_of": "2026-12-24",
+      "strategy": "regola_assess",
+      "symbol": "META",
+      "side": "buy",
+      "share": 0.15,
+      "close_all": false,
+      "sent": "accettato",
+      "status": null
+    },
+    {
+      "as_of": "2026-12-24",
+      "strategy": "regola_assess",
+      "symbol": "AMZN",
+      "side": "buy",
+      "share": 0.15,
+      "close_all": false,
+      "sent": "accettato",
+      "status": null
+    },
     {
       "as_of": "2026-12-23",
       "strategy": "regola_assess",
@@ -302,7 +355,7 @@
       "share": 0.15,
       "close_all": false,
       "sent": "accettato",
-      "status": null
+      "status": "filled"
     },
     {
       "as_of": "2026-12-22",
