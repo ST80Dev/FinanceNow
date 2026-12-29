@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T02:41:05+00:00",
+  "generated": "2026-12-29T04:27:47+00:00",
   "min_sessions_verdict": 63,
   "strategies": [
     {
@@ -8,12 +8,12 @@
       "kind": "buy_hold",
       "is_benchmark": true,
       "start": "2026-11-19",
-      "as_of": "2026-12-24",
-      "n_sessions": 24,
-      "return": 0.068179,
-      "day_return": 0.004235,
+      "as_of": "2026-12-28",
+      "n_sessions": 25,
+      "return": 0.067369,
+      "day_return": -0.00081,
       "cash_share": 0.0094,
-      "decision_as_of": "2026-12-24",
+      "decision_as_of": "2026-12-28",
       "weights": [
         {
           "symbol": "QQQ",
@@ -46,7 +46,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-28"
         ],
         "returns": [
           0.0,
@@ -72,11 +73,12 @@
           0.063508,
           0.046182,
           0.063944,
-          0.068179
+          0.068179,
+          0.067369
         ]
       },
       "last_run": {
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -88,12 +90,12 @@
       "kind": "assess_rule",
       "is_benchmark": false,
       "start": "2026-11-19",
-      "as_of": "2026-12-24",
-      "n_sessions": 24,
-      "return": -0.009182,
-      "day_return": 0.000941,
-      "cash_share": 0.8492,
-      "decision_as_of": "2026-12-24",
+      "as_of": "2026-12-28",
+      "n_sessions": 25,
+      "return": -0.009544,
+      "day_return": -0.000362,
+      "cash_share": 0.3993,
+      "decision_as_of": "2026-12-28",
       "weights": [
         {
           "symbol": "AAPL",
@@ -141,7 +143,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-28"
         ],
         "returns": [
           0.0,
@@ -167,13 +170,14 @@
           -0.008856,
           -0.010393,
           -0.010123,
-          -0.009182
+          -0.009182,
+          -0.009544
         ]
       },
       "last_run": {
-        "as_of": "2026-12-24",
-        "blocked": "3 ordini ancora in attesa di esecuzione (AMZN, META, TSLA)",
-        "n_orders": 3,
+        "as_of": "2026-12-28",
+        "blocked": null,
+        "n_orders": 0,
         "has_account": true
       }
     },
@@ -183,12 +187,12 @@
       "kind": "indication",
       "is_benchmark": false,
       "start": "2026-11-20",
-      "as_of": "2026-12-24",
-      "n_sessions": 23,
-      "return": -0.02516,
-      "day_return": -0.00083,
-      "cash_share": 0.8135,
-      "decision_as_of": "2026-12-24",
+      "as_of": "2026-12-28",
+      "n_sessions": 24,
+      "return": -0.024676,
+      "day_return": 0.000484,
+      "cash_share": 0.8131,
+      "decision_as_of": "2026-12-28",
       "weights": [
         {
           "symbol": "PSQ",
@@ -220,7 +224,8 @@
           "2026-12-21",
           "2026-12-22",
           "2026-12-23",
-          "2026-12-24"
+          "2026-12-24",
+          "2026-12-28"
         ],
         "returns": [
           0.0,
@@ -245,11 +250,12 @@
           -0.021704,
           -0.020529,
           -0.02433,
-          -0.02516
+          -0.02516,
+          -0.024676
         ]
       },
       "last_run": {
-        "as_of": "2026-12-24",
+        "as_of": "2026-12-28",
         "blocked": null,
         "n_orders": 0,
         "has_account": true
@@ -260,7 +266,7 @@
     {
       "strategy": "regola_assess",
       "benchmark": "bench_qqq",
-      "n_sessions": 24,
+      "n_sessions": 25,
       "dates": [
         "2026-11-19",
         "2026-11-20",
@@ -285,7 +291,8 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ],
       "excess": [
         0.0,
@@ -311,7 +318,8 @@
         -0.072364,
         -0.056575,
         -0.074067,
-        -0.077361
+        -0.077361,
+        -0.076914
       ],
       "verdict": "presto"
     }
@@ -325,7 +333,7 @@
       "share": 0.15,
       "close_all": false,
       "sent": "accettato",
-      "status": null
+      "status": "filled"
     },
     {
       "as_of": "2026-12-24",
@@ -335,7 +343,7 @@
       "share": 0.15,
       "close_all": false,
       "sent": "accettato",
-      "status": null
+      "status": "filled"
     },
     {
       "as_of": "2026-12-24",
@@ -345,7 +353,7 @@
       "share": 0.15,
       "close_all": false,
       "sent": "accettato",
-      "status": null
+      "status": "filled"
     },
     {
       "as_of": "2026-12-23",
